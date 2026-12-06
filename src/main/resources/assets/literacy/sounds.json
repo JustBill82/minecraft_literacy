@@ -1,0 +1,6210 @@
+{
+  "combined.acacia_tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/acacia_tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.allay": {
+    "sounds": [
+      {
+        "name": "literacy:combined/allay",
+        "stream": false
+      }
+    ]
+  },
+  "combined.amethyst": {
+    "sounds": [
+      {
+        "name": "literacy:combined/amethyst",
+        "stream": false
+      }
+    ]
+  },
+  "combined.anvil": {
+    "sounds": [
+      {
+        "name": "literacy:combined/anvil",
+        "stream": false
+      }
+    ]
+  },
+  "combined.apple": {
+    "sounds": [
+      {
+        "name": "literacy:combined/apple",
+        "stream": false
+      }
+    ]
+  },
+  "combined.armadillo": {
+    "sounds": [
+      {
+        "name": "literacy:combined/armadillo",
+        "stream": false
+      }
+    ]
+  },
+  "combined.armor": {
+    "sounds": [
+      {
+        "name": "literacy:combined/armor",
+        "stream": false
+      }
+    ]
+  },
+  "combined.arrow": {
+    "sounds": [
+      {
+        "name": "literacy:combined/arrow",
+        "stream": false
+      }
+    ]
+  },
+  "combined.axe": {
+    "sounds": [
+      {
+        "name": "literacy:combined/axe",
+        "stream": false
+      }
+    ]
+  },
+  "combined.axolotl": {
+    "sounds": [
+      {
+        "name": "literacy:combined/axolotl",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bamboo": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bamboo",
+        "stream": false
+      }
+    ]
+  },
+  "combined.banner": {
+    "sounds": [
+      {
+        "name": "literacy:combined/banner",
+        "stream": false
+      }
+    ]
+  },
+  "combined.barrel": {
+    "sounds": [
+      {
+        "name": "literacy:combined/barrel",
+        "stream": false
+      }
+    ]
+  },
+  "combined.basalt": {
+    "sounds": [
+      {
+        "name": "literacy:combined/basalt",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bat": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bat",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bed": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bed",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bee": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bee",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bell": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bell",
+        "stream": false
+      }
+    ]
+  },
+  "combined.birch_tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/birch_tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.black": {
+    "sounds": [
+      {
+        "name": "literacy:combined/black",
+        "stream": false
+      }
+    ]
+  },
+  "combined.blaze": {
+    "sounds": [
+      {
+        "name": "literacy:combined/blaze",
+        "stream": false
+      }
+    ]
+  },
+  "combined.blue": {
+    "sounds": [
+      {
+        "name": "literacy:combined/blue",
+        "stream": false
+      }
+    ]
+  },
+  "combined.boat": {
+    "sounds": [
+      {
+        "name": "literacy:combined/boat",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bone": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bone",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bone_meal": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bone_meal",
+        "stream": false
+      }
+    ]
+  },
+  "combined.book": {
+    "sounds": [
+      {
+        "name": "literacy:combined/book",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bookshelf": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bookshelf",
+        "stream": false
+      }
+    ]
+  },
+  "combined.boots": {
+    "sounds": [
+      {
+        "name": "literacy:combined/boots",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bottle": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bottle",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bow": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bow",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bowl": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bowl",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bread": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bread",
+        "stream": false
+      }
+    ]
+  },
+  "combined.breeze": {
+    "sounds": [
+      {
+        "name": "literacy:combined/breeze",
+        "stream": false
+      }
+    ]
+  },
+  "combined.brick": {
+    "sounds": [
+      {
+        "name": "literacy:combined/brick",
+        "stream": false
+      }
+    ]
+  },
+  "combined.brown": {
+    "sounds": [
+      {
+        "name": "literacy:combined/brown",
+        "stream": false
+      }
+    ]
+  },
+  "combined.brush": {
+    "sounds": [
+      {
+        "name": "literacy:combined/brush",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bucket": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bucket",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bud": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bud",
+        "stream": false
+      }
+    ]
+  },
+  "combined.bush": {
+    "sounds": [
+      {
+        "name": "literacy:combined/bush",
+        "stream": false
+      }
+    ]
+  },
+  "combined.button": {
+    "sounds": [
+      {
+        "name": "literacy:combined/button",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cactus": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cactus",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cake": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cake",
+        "stream": false
+      }
+    ]
+  },
+  "combined.camel": {
+    "sounds": [
+      {
+        "name": "literacy:combined/camel",
+        "stream": false
+      }
+    ]
+  },
+  "combined.camel_husk": {
+    "sounds": [
+      {
+        "name": "literacy:combined/camel_husk",
+        "stream": false
+      }
+    ]
+  },
+  "combined.campfire": {
+    "sounds": [
+      {
+        "name": "literacy:combined/campfire",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cane": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cane",
+        "stream": false
+      }
+    ]
+  },
+  "combined.carpet": {
+    "sounds": [
+      {
+        "name": "literacy:combined/carpet",
+        "stream": false
+      }
+    ]
+  },
+  "combined.carrot": {
+    "sounds": [
+      {
+        "name": "literacy:combined/carrot",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cat": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cat",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cauldron": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cauldron",
+        "stream": false
+      }
+    ]
+  },
+  "combined.chain": {
+    "sounds": [
+      {
+        "name": "literacy:combined/chain",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cherry_tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cherry_tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.chest": {
+    "sounds": [
+      {
+        "name": "literacy:combined/chest",
+        "stream": false
+      }
+    ]
+  },
+  "combined.chicken": {
+    "sounds": [
+      {
+        "name": "literacy:combined/chicken",
+        "stream": false
+      }
+    ]
+  },
+  "combined.clock": {
+    "sounds": [
+      {
+        "name": "literacy:combined/clock",
+        "stream": false
+      }
+    ]
+  },
+  "combined.coal": {
+    "sounds": [
+      {
+        "name": "literacy:combined/coal",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cod": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cod",
+        "stream": false
+      }
+    ]
+  },
+  "combined.compass": {
+    "sounds": [
+      {
+        "name": "literacy:combined/compass",
+        "stream": false
+      }
+    ]
+  },
+  "combined.composter": {
+    "sounds": [
+      {
+        "name": "literacy:combined/composter",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cookie": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cookie",
+        "stream": false
+      }
+    ]
+  },
+  "combined.copper": {
+    "sounds": [
+      {
+        "name": "literacy:combined/copper",
+        "stream": false
+      }
+    ]
+  },
+  "combined.copper_golem": {
+    "sounds": [
+      {
+        "name": "literacy:combined/copper_golem",
+        "stream": false
+      }
+    ]
+  },
+  "combined.coral": {
+    "sounds": [
+      {
+        "name": "literacy:combined/coral",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cow": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cow",
+        "stream": false
+      }
+    ]
+  },
+  "combined.creaking": {
+    "sounds": [
+      {
+        "name": "literacy:combined/creaking",
+        "stream": false
+      }
+    ]
+  },
+  "combined.creeper": {
+    "sounds": [
+      {
+        "name": "literacy:combined/creeper",
+        "stream": false
+      }
+    ]
+  },
+  "combined.cyan": {
+    "sounds": [
+      {
+        "name": "literacy:combined/cyan",
+        "stream": false
+      }
+    ]
+  },
+  "combined.diamond": {
+    "sounds": [
+      {
+        "name": "literacy:combined/diamond",
+        "stream": false
+      }
+    ]
+  },
+  "combined.dirt": {
+    "sounds": [
+      {
+        "name": "literacy:combined/dirt",
+        "stream": false
+      }
+    ]
+  },
+  "combined.dolphin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/dolphin",
+        "stream": false
+      }
+    ]
+  },
+  "combined.donkey": {
+    "sounds": [
+      {
+        "name": "literacy:combined/donkey",
+        "stream": false
+      }
+    ]
+  },
+  "combined.door": {
+    "sounds": [
+      {
+        "name": "literacy:combined/door",
+        "stream": false
+      }
+    ]
+  },
+  "combined.dragon": {
+    "sounds": [
+      {
+        "name": "literacy:combined/dragon",
+        "stream": false
+      }
+    ]
+  },
+  "combined.drip": {
+    "sounds": [
+      {
+        "name": "literacy:combined/drip",
+        "stream": false
+      }
+    ]
+  },
+  "combined.dust": {
+    "sounds": [
+      {
+        "name": "literacy:combined/dust",
+        "stream": false
+      }
+    ]
+  },
+  "combined.dye": {
+    "sounds": [
+      {
+        "name": "literacy:combined/dye",
+        "stream": false
+      }
+    ]
+  },
+  "combined.egg": {
+    "sounds": [
+      {
+        "name": "literacy:combined/egg",
+        "stream": false
+      }
+    ]
+  },
+  "combined.elder_guardian": {
+    "sounds": [
+      {
+        "name": "literacy:combined/elder_guardian",
+        "stream": false
+      }
+    ]
+  },
+  "combined.emerald": {
+    "sounds": [
+      {
+        "name": "literacy:combined/emerald",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ender_dragon": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ender_dragon",
+        "stream": false
+      }
+    ]
+  },
+  "combined.enderman": {
+    "sounds": [
+      {
+        "name": "literacy:combined/enderman",
+        "stream": false
+      }
+    ]
+  },
+  "combined.endermite": {
+    "sounds": [
+      {
+        "name": "literacy:combined/endermite",
+        "stream": false
+      }
+    ]
+  },
+  "combined.evoker": {
+    "sounds": [
+      {
+        "name": "literacy:combined/evoker",
+        "stream": false
+      }
+    ]
+  },
+  "combined.feather": {
+    "sounds": [
+      {
+        "name": "literacy:combined/feather",
+        "stream": false
+      }
+    ]
+  },
+  "combined.fence": {
+    "sounds": [
+      {
+        "name": "literacy:combined/fence",
+        "stream": false
+      }
+    ]
+  },
+  "combined.fern": {
+    "sounds": [
+      {
+        "name": "literacy:combined/fern",
+        "stream": false
+      }
+    ]
+  },
+  "combined.fire": {
+    "sounds": [
+      {
+        "name": "literacy:combined/fire",
+        "stream": false
+      }
+    ]
+  },
+  "combined.firework": {
+    "sounds": [
+      {
+        "name": "literacy:combined/firework",
+        "stream": false
+      }
+    ]
+  },
+  "combined.fish": {
+    "sounds": [
+      {
+        "name": "literacy:combined/fish",
+        "stream": false
+      }
+    ]
+  },
+  "combined.flint": {
+    "sounds": [
+      {
+        "name": "literacy:combined/flint",
+        "stream": false
+      }
+    ]
+  },
+  "combined.flower": {
+    "sounds": [
+      {
+        "name": "literacy:combined/flower",
+        "stream": false
+      }
+    ]
+  },
+  "combined.fox": {
+    "sounds": [
+      {
+        "name": "literacy:combined/fox",
+        "stream": false
+      }
+    ]
+  },
+  "combined.frame": {
+    "sounds": [
+      {
+        "name": "literacy:combined/frame",
+        "stream": false
+      }
+    ]
+  },
+  "combined.frog": {
+    "sounds": [
+      {
+        "name": "literacy:combined/frog",
+        "stream": false
+      }
+    ]
+  },
+  "combined.furnace": {
+    "sounds": [
+      {
+        "name": "literacy:combined/furnace",
+        "stream": false
+      }
+    ]
+  },
+  "combined.gate": {
+    "sounds": [
+      {
+        "name": "literacy:combined/gate",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ghast": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ghast",
+        "stream": false
+      }
+    ]
+  },
+  "combined.glass": {
+    "sounds": [
+      {
+        "name": "literacy:combined/glass",
+        "stream": false
+      }
+    ]
+  },
+  "combined.goat": {
+    "sounds": [
+      {
+        "name": "literacy:combined/goat",
+        "stream": false
+      }
+    ]
+  },
+  "combined.gold": {
+    "sounds": [
+      {
+        "name": "literacy:combined/gold",
+        "stream": false
+      }
+    ]
+  },
+  "combined.granite": {
+    "sounds": [
+      {
+        "name": "literacy:combined/granite",
+        "stream": false
+      }
+    ]
+  },
+  "combined.grass": {
+    "sounds": [
+      {
+        "name": "literacy:combined/grass",
+        "stream": false
+      }
+    ]
+  },
+  "combined.gravel": {
+    "sounds": [
+      {
+        "name": "literacy:combined/gravel",
+        "stream": false
+      }
+    ]
+  },
+  "combined.gray": {
+    "sounds": [
+      {
+        "name": "literacy:combined/gray",
+        "stream": false
+      }
+    ]
+  },
+  "combined.green": {
+    "sounds": [
+      {
+        "name": "literacy:combined/green",
+        "stream": false
+      }
+    ]
+  },
+  "combined.grindstone": {
+    "sounds": [
+      {
+        "name": "literacy:combined/grindstone",
+        "stream": false
+      }
+    ]
+  },
+  "combined.guardian": {
+    "sounds": [
+      {
+        "name": "literacy:combined/guardian",
+        "stream": false
+      }
+    ]
+  },
+  "combined.happy_ghast": {
+    "sounds": [
+      {
+        "name": "literacy:combined/happy_ghast",
+        "stream": false
+      }
+    ]
+  },
+  "combined.hay": {
+    "sounds": [
+      {
+        "name": "literacy:combined/hay",
+        "stream": false
+      }
+    ]
+  },
+  "combined.heart": {
+    "sounds": [
+      {
+        "name": "literacy:combined/heart",
+        "stream": false
+      }
+    ]
+  },
+  "combined.helmet": {
+    "sounds": [
+      {
+        "name": "literacy:combined/helmet",
+        "stream": false
+      }
+    ]
+  },
+  "combined.hive": {
+    "sounds": [
+      {
+        "name": "literacy:combined/hive",
+        "stream": false
+      }
+    ]
+  },
+  "combined.hoe": {
+    "sounds": [
+      {
+        "name": "literacy:combined/hoe",
+        "stream": false
+      }
+    ]
+  },
+  "combined.hoglin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/hoglin",
+        "stream": false
+      }
+    ]
+  },
+  "combined.honey": {
+    "sounds": [
+      {
+        "name": "literacy:combined/honey",
+        "stream": false
+      }
+    ]
+  },
+  "combined.horn": {
+    "sounds": [
+      {
+        "name": "literacy:combined/horn",
+        "stream": false
+      }
+    ]
+  },
+  "combined.horse": {
+    "sounds": [
+      {
+        "name": "literacy:combined/horse",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ice": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ice",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ink": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ink",
+        "stream": false
+      }
+    ]
+  },
+  "combined.iron": {
+    "sounds": [
+      {
+        "name": "literacy:combined/iron",
+        "stream": false
+      }
+    ]
+  },
+  "combined.iron_golem": {
+    "sounds": [
+      {
+        "name": "literacy:combined/iron_golem",
+        "stream": false
+      }
+    ]
+  },
+  "combined.jukebox": {
+    "sounds": [
+      {
+        "name": "literacy:combined/jukebox",
+        "stream": false
+      }
+    ]
+  },
+  "combined.kelp": {
+    "sounds": [
+      {
+        "name": "literacy:combined/kelp",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ladder": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ladder",
+        "stream": false
+      }
+    ]
+  },
+  "combined.lamp": {
+    "sounds": [
+      {
+        "name": "literacy:combined/lamp",
+        "stream": false
+      }
+    ]
+  },
+  "combined.lantern": {
+    "sounds": [
+      {
+        "name": "literacy:combined/lantern",
+        "stream": false
+      }
+    ]
+  },
+  "combined.lead": {
+    "sounds": [
+      {
+        "name": "literacy:combined/lead",
+        "stream": false
+      }
+    ]
+  },
+  "combined.leaf": {
+    "sounds": [
+      {
+        "name": "literacy:combined/leaf",
+        "stream": false
+      }
+    ]
+  },
+  "combined.leather": {
+    "sounds": [
+      {
+        "name": "literacy:combined/leather",
+        "stream": false
+      }
+    ]
+  },
+  "combined.leggings": {
+    "sounds": [
+      {
+        "name": "literacy:combined/leggings",
+        "stream": false
+      }
+    ]
+  },
+  "combined.lever": {
+    "sounds": [
+      {
+        "name": "literacy:combined/lever",
+        "stream": false
+      }
+    ]
+  },
+  "combined.lightning_rod": {
+    "sounds": [
+      {
+        "name": "literacy:combined/lightning_rod",
+        "stream": false
+      }
+    ]
+  },
+  "combined.lime": {
+    "sounds": [
+      {
+        "name": "literacy:combined/lime",
+        "stream": false
+      }
+    ]
+  },
+  "combined.llama": {
+    "sounds": [
+      {
+        "name": "literacy:combined/llama",
+        "stream": false
+      }
+    ]
+  },
+  "combined.mace": {
+    "sounds": [
+      {
+        "name": "literacy:combined/mace",
+        "stream": false
+      }
+    ]
+  },
+  "combined.magma": {
+    "sounds": [
+      {
+        "name": "literacy:combined/magma",
+        "stream": false
+      }
+    ]
+  },
+  "combined.magma_cube": {
+    "sounds": [
+      {
+        "name": "literacy:combined/magma_cube",
+        "stream": false
+      }
+    ]
+  },
+  "combined.mangrove_tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/mangrove_tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.map": {
+    "sounds": [
+      {
+        "name": "literacy:combined/map",
+        "stream": false
+      }
+    ]
+  },
+  "combined.melon": {
+    "sounds": [
+      {
+        "name": "literacy:combined/melon",
+        "stream": false
+      }
+    ]
+  },
+  "combined.milk": {
+    "sounds": [
+      {
+        "name": "literacy:combined/milk",
+        "stream": false
+      }
+    ]
+  },
+  "combined.mooshroom": {
+    "sounds": [
+      {
+        "name": "literacy:combined/mooshroom",
+        "stream": false
+      }
+    ]
+  },
+  "combined.moss": {
+    "sounds": [
+      {
+        "name": "literacy:combined/moss",
+        "stream": false
+      }
+    ]
+  },
+  "combined.mud": {
+    "sounds": [
+      {
+        "name": "literacy:combined/mud",
+        "stream": false
+      }
+    ]
+  },
+  "combined.mule": {
+    "sounds": [
+      {
+        "name": "literacy:combined/mule",
+        "stream": false
+      }
+    ]
+  },
+  "combined.mushroom": {
+    "sounds": [
+      {
+        "name": "literacy:combined/mushroom",
+        "stream": false
+      }
+    ]
+  },
+  "combined.nautilus": {
+    "sounds": [
+      {
+        "name": "literacy:combined/nautilus",
+        "stream": false
+      }
+    ]
+  },
+  "combined.nest": {
+    "sounds": [
+      {
+        "name": "literacy:combined/nest",
+        "stream": false
+      }
+    ]
+  },
+  "combined.note": {
+    "sounds": [
+      {
+        "name": "literacy:combined/note",
+        "stream": false
+      }
+    ]
+  },
+  "combined.oak_tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/oak_tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.obsidian": {
+    "sounds": [
+      {
+        "name": "literacy:combined/obsidian",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ocelot": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ocelot",
+        "stream": false
+      }
+    ]
+  },
+  "combined.orange": {
+    "sounds": [
+      {
+        "name": "literacy:combined/orange",
+        "stream": false
+      }
+    ]
+  },
+  "combined.panda": {
+    "sounds": [
+      {
+        "name": "literacy:combined/panda",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pane": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pane",
+        "stream": false
+      }
+    ]
+  },
+  "combined.paper": {
+    "sounds": [
+      {
+        "name": "literacy:combined/paper",
+        "stream": false
+      }
+    ]
+  },
+  "combined.parrot": {
+    "sounds": [
+      {
+        "name": "literacy:combined/parrot",
+        "stream": false
+      }
+    ]
+  },
+  "combined.path": {
+    "sounds": [
+      {
+        "name": "literacy:combined/path",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pearl": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pearl",
+        "stream": false
+      }
+    ]
+  },
+  "combined.phantom": {
+    "sounds": [
+      {
+        "name": "literacy:combined/phantom",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pickaxe": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pickaxe",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pie": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pie",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pig": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pig",
+        "stream": false
+      }
+    ]
+  },
+  "combined.piglin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/piglin",
+        "stream": false
+      }
+    ]
+  },
+  "combined.piglin_brute": {
+    "sounds": [
+      {
+        "name": "literacy:combined/piglin_brute",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pillager": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pillager",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pink": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pink",
+        "stream": false
+      }
+    ]
+  },
+  "combined.planks": {
+    "sounds": [
+      {
+        "name": "literacy:combined/planks",
+        "stream": false
+      }
+    ]
+  },
+  "combined.plant": {
+    "sounds": [
+      {
+        "name": "literacy:combined/plant",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pod": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pod",
+        "stream": false
+      }
+    ]
+  },
+  "combined.polar_bear": {
+    "sounds": [
+      {
+        "name": "literacy:combined/polar_bear",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pot": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pot",
+        "stream": false
+      }
+    ]
+  },
+  "combined.potato": {
+    "sounds": [
+      {
+        "name": "literacy:combined/potato",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pufferfish": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pufferfish",
+        "stream": false
+      }
+    ]
+  },
+  "combined.pumpkin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/pumpkin",
+        "stream": false
+      }
+    ]
+  },
+  "combined.purple": {
+    "sounds": [
+      {
+        "name": "literacy:combined/purple",
+        "stream": false
+      }
+    ]
+  },
+  "combined.quartz": {
+    "sounds": [
+      {
+        "name": "literacy:combined/quartz",
+        "stream": false
+      }
+    ]
+  },
+  "combined.rabbit": {
+    "sounds": [
+      {
+        "name": "literacy:combined/rabbit",
+        "stream": false
+      }
+    ]
+  },
+  "combined.rail": {
+    "sounds": [
+      {
+        "name": "literacy:combined/rail",
+        "stream": false
+      }
+    ]
+  },
+  "combined.ravager": {
+    "sounds": [
+      {
+        "name": "literacy:combined/ravager",
+        "stream": false
+      }
+    ]
+  },
+  "combined.raw": {
+    "sounds": [
+      {
+        "name": "literacy:combined/raw",
+        "stream": false
+      }
+    ]
+  },
+  "combined.red": {
+    "sounds": [
+      {
+        "name": "literacy:combined/red",
+        "stream": false
+      }
+    ]
+  },
+  "combined.resin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/resin",
+        "stream": false
+      }
+    ]
+  },
+  "combined.rock": {
+    "sounds": [
+      {
+        "name": "literacy:combined/rock",
+        "stream": false
+      }
+    ]
+  },
+  "combined.rod": {
+    "sounds": [
+      {
+        "name": "literacy:combined/rod",
+        "stream": false
+      }
+    ]
+  },
+  "combined.root": {
+    "sounds": [
+      {
+        "name": "literacy:combined/root",
+        "stream": false
+      }
+    ]
+  },
+  "combined.rose": {
+    "sounds": [
+      {
+        "name": "literacy:combined/rose",
+        "stream": false
+      }
+    ]
+  },
+  "combined.saddle": {
+    "sounds": [
+      {
+        "name": "literacy:combined/saddle",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sand": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sand",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sandstone": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sandstone",
+        "stream": false
+      }
+    ]
+  },
+  "combined.scaffolding": {
+    "sounds": [
+      {
+        "name": "literacy:combined/scaffolding",
+        "stream": false
+      }
+    ]
+  },
+  "combined.seed": {
+    "sounds": [
+      {
+        "name": "literacy:combined/seed",
+        "stream": false
+      }
+    ]
+  },
+  "combined.shears": {
+    "sounds": [
+      {
+        "name": "literacy:combined/shears",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sheep": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sheep",
+        "stream": false
+      }
+    ]
+  },
+  "combined.shell": {
+    "sounds": [
+      {
+        "name": "literacy:combined/shell",
+        "stream": false
+      }
+    ]
+  },
+  "combined.shield": {
+    "sounds": [
+      {
+        "name": "literacy:combined/shield",
+        "stream": false
+      }
+    ]
+  },
+  "combined.shovel": {
+    "sounds": [
+      {
+        "name": "literacy:combined/shovel",
+        "stream": false
+      }
+    ]
+  },
+  "combined.shulker": {
+    "sounds": [
+      {
+        "name": "literacy:combined/shulker",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sign": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sign",
+        "stream": false
+      }
+    ]
+  },
+  "combined.silverfish": {
+    "sounds": [
+      {
+        "name": "literacy:combined/silverfish",
+        "stream": false
+      }
+    ]
+  },
+  "combined.skeleton": {
+    "sounds": [
+      {
+        "name": "literacy:combined/skeleton",
+        "stream": false
+      }
+    ]
+  },
+  "combined.slab": {
+    "sounds": [
+      {
+        "name": "literacy:combined/slab",
+        "stream": false
+      }
+    ]
+  },
+  "combined.slime": {
+    "sounds": [
+      {
+        "name": "literacy:combined/slime",
+        "stream": false
+      }
+    ]
+  },
+  "combined.smoker": {
+    "sounds": [
+      {
+        "name": "literacy:combined/smoker",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sniffer": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sniffer",
+        "stream": false
+      }
+    ]
+  },
+  "combined.snow": {
+    "sounds": [
+      {
+        "name": "literacy:combined/snow",
+        "stream": false
+      }
+    ]
+  },
+  "combined.snow_golem": {
+    "sounds": [
+      {
+        "name": "literacy:combined/snow_golem",
+        "stream": false
+      }
+    ]
+  },
+  "combined.snowball": {
+    "sounds": [
+      {
+        "name": "literacy:combined/snowball",
+        "stream": false
+      }
+    ]
+  },
+  "combined.spear": {
+    "sounds": [
+      {
+        "name": "literacy:combined/spear",
+        "stream": false
+      }
+    ]
+  },
+  "combined.spider": {
+    "sounds": [
+      {
+        "name": "literacy:combined/spider",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sponge": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sponge",
+        "stream": false
+      }
+    ]
+  },
+  "combined.spruce_tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/spruce_tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.spyglass": {
+    "sounds": [
+      {
+        "name": "literacy:combined/spyglass",
+        "stream": false
+      }
+    ]
+  },
+  "combined.squid": {
+    "sounds": [
+      {
+        "name": "literacy:combined/squid",
+        "stream": false
+      }
+    ]
+  },
+  "combined.stairs": {
+    "sounds": [
+      {
+        "name": "literacy:combined/stairs",
+        "stream": false
+      }
+    ]
+  },
+  "combined.stick": {
+    "sounds": [
+      {
+        "name": "literacy:combined/stick",
+        "stream": false
+      }
+    ]
+  },
+  "combined.strider": {
+    "sounds": [
+      {
+        "name": "literacy:combined/strider",
+        "stream": false
+      }
+    ]
+  },
+  "combined.string": {
+    "sounds": [
+      {
+        "name": "literacy:combined/string",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sugar": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sugar",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sulfur": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sulfur",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sulfur_cube": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sulfur_cube",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sunflower": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sunflower",
+        "stream": false
+      }
+    ]
+  },
+  "combined.sword": {
+    "sounds": [
+      {
+        "name": "literacy:combined/sword",
+        "stream": false
+      }
+    ]
+  },
+  "combined.tadpole": {
+    "sounds": [
+      {
+        "name": "literacy:combined/tadpole",
+        "stream": false
+      }
+    ]
+  },
+  "combined.tnt": {
+    "sounds": [
+      {
+        "name": "literacy:combined/tnt",
+        "stream": false
+      }
+    ]
+  },
+  "combined.torch": {
+    "sounds": [
+      {
+        "name": "literacy:combined/torch",
+        "stream": false
+      }
+    ]
+  },
+  "combined.trapdoor": {
+    "sounds": [
+      {
+        "name": "literacy:combined/trapdoor",
+        "stream": false
+      }
+    ]
+  },
+  "combined.tree": {
+    "sounds": [
+      {
+        "name": "literacy:combined/tree",
+        "stream": false
+      }
+    ]
+  },
+  "combined.trident": {
+    "sounds": [
+      {
+        "name": "literacy:combined/trident",
+        "stream": false
+      }
+    ]
+  },
+  "combined.tuff": {
+    "sounds": [
+      {
+        "name": "literacy:combined/tuff",
+        "stream": false
+      }
+    ]
+  },
+  "combined.tulip": {
+    "sounds": [
+      {
+        "name": "literacy:combined/tulip",
+        "stream": false
+      }
+    ]
+  },
+  "combined.turtle": {
+    "sounds": [
+      {
+        "name": "literacy:combined/turtle",
+        "stream": false
+      }
+    ]
+  },
+  "combined.vex": {
+    "sounds": [
+      {
+        "name": "literacy:combined/vex",
+        "stream": false
+      }
+    ]
+  },
+  "combined.villager": {
+    "sounds": [
+      {
+        "name": "literacy:combined/villager",
+        "stream": false
+      }
+    ]
+  },
+  "combined.vindicator": {
+    "sounds": [
+      {
+        "name": "literacy:combined/vindicator",
+        "stream": false
+      }
+    ]
+  },
+  "combined.vine": {
+    "sounds": [
+      {
+        "name": "literacy:combined/vine",
+        "stream": false
+      }
+    ]
+  },
+  "combined.wall": {
+    "sounds": [
+      {
+        "name": "literacy:combined/wall",
+        "stream": false
+      }
+    ]
+  },
+  "combined.warden": {
+    "sounds": [
+      {
+        "name": "literacy:combined/warden",
+        "stream": false
+      }
+    ]
+  },
+  "combined.web": {
+    "sounds": [
+      {
+        "name": "literacy:combined/web",
+        "stream": false
+      }
+    ]
+  },
+  "combined.wheat": {
+    "sounds": [
+      {
+        "name": "literacy:combined/wheat",
+        "stream": false
+      }
+    ]
+  },
+  "combined.white": {
+    "sounds": [
+      {
+        "name": "literacy:combined/white",
+        "stream": false
+      }
+    ]
+  },
+  "combined.witch": {
+    "sounds": [
+      {
+        "name": "literacy:combined/witch",
+        "stream": false
+      }
+    ]
+  },
+  "combined.wither": {
+    "sounds": [
+      {
+        "name": "literacy:combined/wither",
+        "stream": false
+      }
+    ]
+  },
+  "combined.wolf": {
+    "sounds": [
+      {
+        "name": "literacy:combined/wolf",
+        "stream": false
+      }
+    ]
+  },
+  "combined.wood": {
+    "sounds": [
+      {
+        "name": "literacy:combined/wood",
+        "stream": false
+      }
+    ]
+  },
+  "combined.wool": {
+    "sounds": [
+      {
+        "name": "literacy:combined/wool",
+        "stream": false
+      }
+    ]
+  },
+  "combined.yellow": {
+    "sounds": [
+      {
+        "name": "literacy:combined/yellow",
+        "stream": false
+      }
+    ]
+  },
+  "combined.zoglin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/zoglin",
+        "stream": false
+      }
+    ]
+  },
+  "combined.zombie": {
+    "sounds": [
+      {
+        "name": "literacy:combined/zombie",
+        "stream": false
+      }
+    ]
+  },
+  "combined.zombified_piglin": {
+    "sounds": [
+      {
+        "name": "literacy:combined/zombified_piglin",
+        "stream": false
+      }
+    ]
+  },
+  "letter.a": {
+    "sounds": [
+      {
+        "name": "literacy:letters/a",
+        "stream": false
+      }
+    ]
+  },
+  "letter.b": {
+    "sounds": [
+      {
+        "name": "literacy:letters/b",
+        "stream": false
+      }
+    ]
+  },
+  "letter.c": {
+    "sounds": [
+      {
+        "name": "literacy:letters/c",
+        "stream": false
+      }
+    ]
+  },
+  "letter.d": {
+    "sounds": [
+      {
+        "name": "literacy:letters/d",
+        "stream": false
+      }
+    ]
+  },
+  "letter.e": {
+    "sounds": [
+      {
+        "name": "literacy:letters/e",
+        "stream": false
+      }
+    ]
+  },
+  "letter.f": {
+    "sounds": [
+      {
+        "name": "literacy:letters/f",
+        "stream": false
+      }
+    ]
+  },
+  "letter.g": {
+    "sounds": [
+      {
+        "name": "literacy:letters/g",
+        "stream": false
+      }
+    ]
+  },
+  "letter.h": {
+    "sounds": [
+      {
+        "name": "literacy:letters/h",
+        "stream": false
+      }
+    ]
+  },
+  "letter.i": {
+    "sounds": [
+      {
+        "name": "literacy:letters/i",
+        "stream": false
+      }
+    ]
+  },
+  "letter.j": {
+    "sounds": [
+      {
+        "name": "literacy:letters/j",
+        "stream": false
+      }
+    ]
+  },
+  "letter.k": {
+    "sounds": [
+      {
+        "name": "literacy:letters/k",
+        "stream": false
+      }
+    ]
+  },
+  "letter.l": {
+    "sounds": [
+      {
+        "name": "literacy:letters/l",
+        "stream": false
+      }
+    ]
+  },
+  "letter.m": {
+    "sounds": [
+      {
+        "name": "literacy:letters/m",
+        "stream": false
+      }
+    ]
+  },
+  "letter.n": {
+    "sounds": [
+      {
+        "name": "literacy:letters/n",
+        "stream": false
+      }
+    ]
+  },
+  "letter.o": {
+    "sounds": [
+      {
+        "name": "literacy:letters/o",
+        "stream": false
+      }
+    ]
+  },
+  "letter.p": {
+    "sounds": [
+      {
+        "name": "literacy:letters/p",
+        "stream": false
+      }
+    ]
+  },
+  "letter.q": {
+    "sounds": [
+      {
+        "name": "literacy:letters/q",
+        "stream": false
+      }
+    ]
+  },
+  "letter.r": {
+    "sounds": [
+      {
+        "name": "literacy:letters/r",
+        "stream": false
+      }
+    ]
+  },
+  "letter.s": {
+    "sounds": [
+      {
+        "name": "literacy:letters/s",
+        "stream": false
+      }
+    ]
+  },
+  "letter.t": {
+    "sounds": [
+      {
+        "name": "literacy:letters/t",
+        "stream": false
+      }
+    ]
+  },
+  "letter.u": {
+    "sounds": [
+      {
+        "name": "literacy:letters/u",
+        "stream": false
+      }
+    ]
+  },
+  "letter.v": {
+    "sounds": [
+      {
+        "name": "literacy:letters/v",
+        "stream": false
+      }
+    ]
+  },
+  "letter.w": {
+    "sounds": [
+      {
+        "name": "literacy:letters/w",
+        "stream": false
+      }
+    ]
+  },
+  "letter.x": {
+    "sounds": [
+      {
+        "name": "literacy:letters/x",
+        "stream": false
+      }
+    ]
+  },
+  "letter.y": {
+    "sounds": [
+      {
+        "name": "literacy:letters/y",
+        "stream": false
+      }
+    ]
+  },
+  "letter.z": {
+    "sounds": [
+      {
+        "name": "literacy:letters/z",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.acacia_tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/acacia_tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.allay": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/allay",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.amethyst": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/amethyst",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.anvil": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/anvil",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.apple": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/apple",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.armadillo": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/armadillo",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.armor": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/armor",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.arrow": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/arrow",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.axe": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/axe",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.axolotl": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/axolotl",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bamboo": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bamboo",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.banner": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/banner",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.barrel": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/barrel",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.basalt": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/basalt",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bat": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bat",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bed": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bed",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bee": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bee",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bell": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bell",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.birch_tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/birch_tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.black": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/black",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.blaze": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/blaze",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.blue": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/blue",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.boat": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/boat",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bone": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bone",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bone_meal": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bone_meal",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.book": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/book",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bookshelf": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bookshelf",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.boots": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/boots",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bottle": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bottle",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bow": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bow",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bowl": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bowl",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bread": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bread",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.breeze": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/breeze",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.brick": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/brick",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.brown": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/brown",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.brush": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/brush",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bucket": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bucket",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bud": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bud",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.bush": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/bush",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.button": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/button",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cactus": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cactus",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cake": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cake",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.camel": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/camel",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.camel_husk": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/camel_husk",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.campfire": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/campfire",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cane": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cane",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.carpet": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/carpet",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.carrot": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/carrot",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cat": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cat",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cauldron": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cauldron",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.chain": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/chain",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cherry_tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cherry_tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.chest": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/chest",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.chicken": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/chicken",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.clock": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/clock",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.coal": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/coal",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cod": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cod",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.compass": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/compass",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.composter": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/composter",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cookie": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cookie",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.copper": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/copper",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.copper_golem": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/copper_golem",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.coral": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/coral",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cow": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cow",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.creaking": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/creaking",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.creeper": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/creeper",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.cyan": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/cyan",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.diamond": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/diamond",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.dirt": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/dirt",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.dolphin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/dolphin",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.donkey": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/donkey",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.door": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/door",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.dragon": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/dragon",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.drip": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/drip",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.dust": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/dust",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.dye": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/dye",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.egg": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/egg",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.elder_guardian": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/elder_guardian",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.emerald": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/emerald",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ender_dragon": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ender_dragon",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.enderman": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/enderman",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.endermite": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/endermite",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.evoker": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/evoker",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.feather": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/feather",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.fence": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/fence",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.fern": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/fern",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.fire": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/fire",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.firework": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/firework",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.fish": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/fish",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.flint": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/flint",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.flower": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/flower",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.fox": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/fox",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.frame": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/frame",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.frog": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/frog",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.furnace": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/furnace",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.gate": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/gate",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ghast": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ghast",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.glass": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/glass",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.goat": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/goat",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.gold": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/gold",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.granite": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/granite",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.grass": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/grass",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.gravel": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/gravel",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.gray": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/gray",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.green": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/green",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.grindstone": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/grindstone",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.guardian": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/guardian",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.happy_ghast": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/happy_ghast",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.hay": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/hay",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.heart": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/heart",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.helmet": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/helmet",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.hive": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/hive",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.hoe": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/hoe",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.hoglin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/hoglin",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.honey": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/honey",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.horn": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/horn",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.horse": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/horse",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ice": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ice",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ink": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ink",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.iron": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/iron",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.iron_golem": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/iron_golem",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.jukebox": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/jukebox",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.kelp": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/kelp",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ladder": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ladder",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.lamp": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/lamp",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.lantern": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/lantern",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.lead": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/lead",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.leaf": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/leaf",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.leather": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/leather",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.leggings": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/leggings",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.lever": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/lever",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.lightning_rod": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/lightning_rod",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.lime": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/lime",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.llama": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/llama",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.mace": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/mace",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.magma": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/magma",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.magma_cube": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/magma_cube",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.mangrove_tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/mangrove_tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.map": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/map",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.melon": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/melon",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.milk": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/milk",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.mooshroom": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/mooshroom",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.moss": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/moss",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.mud": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/mud",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.mule": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/mule",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.mushroom": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/mushroom",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.nautilus": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/nautilus",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.nest": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/nest",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.note": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/note",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.oak_tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/oak_tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.obsidian": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/obsidian",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ocelot": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ocelot",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.orange": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/orange",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.panda": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/panda",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pane": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pane",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.paper": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/paper",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.parrot": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/parrot",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.path": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/path",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pearl": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pearl",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.phantom": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/phantom",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pickaxe": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pickaxe",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pie": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pie",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pig": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pig",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.piglin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/piglin",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.piglin_brute": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/piglin_brute",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pillager": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pillager",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pink": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pink",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.planks": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/planks",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.plant": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/plant",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pod": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pod",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.polar_bear": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/polar_bear",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pot": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pot",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.potato": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/potato",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pufferfish": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pufferfish",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.pumpkin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/pumpkin",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.purple": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/purple",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.quartz": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/quartz",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.rabbit": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/rabbit",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.rail": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/rail",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.ravager": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/ravager",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.raw": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/raw",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.red": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/red",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.resin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/resin",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.rock": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/rock",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.rod": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/rod",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.root": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/root",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.rose": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/rose",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.saddle": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/saddle",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sand": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sand",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sandstone": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sandstone",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.scaffolding": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/scaffolding",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.seed": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/seed",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.shears": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/shears",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sheep": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sheep",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.shell": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/shell",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.shield": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/shield",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.shovel": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/shovel",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.shulker": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/shulker",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sign": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sign",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.silverfish": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/silverfish",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.skeleton": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/skeleton",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.slab": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/slab",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.slime": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/slime",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.smoker": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/smoker",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sniffer": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sniffer",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.snow": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/snow",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.snow_golem": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/snow_golem",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.snowball": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/snowball",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.spear": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/spear",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.spider": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/spider",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sponge": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sponge",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.spruce_tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/spruce_tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.spyglass": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/spyglass",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.squid": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/squid",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.stairs": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/stairs",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.stick": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/stick",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.strider": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/strider",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.string": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/string",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sugar": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sugar",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sulfur": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sulfur",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sulfur_cube": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sulfur_cube",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sunflower": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sunflower",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.sword": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/sword",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.tadpole": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/tadpole",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.tnt": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/tnt",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.torch": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/torch",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.trapdoor": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/trapdoor",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.tree": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/tree",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.trident": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/trident",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.tuff": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/tuff",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.tulip": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/tulip",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.turtle": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/turtle",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.vex": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/vex",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.villager": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/villager",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.vindicator": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/vindicator",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.vine": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/vine",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.wall": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/wall",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.warden": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/warden",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.web": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/web",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.wheat": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/wheat",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.white": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/white",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.witch": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/witch",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.wither": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/wither",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.wolf": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/wolf",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.wood": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/wood",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.wool": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/wool",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.yellow": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/yellow",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.zoglin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/zoglin",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.zombie": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/zombie",
+        "stream": false
+      }
+    ]
+  },
+  "spelling.zombified_piglin": {
+    "sounds": [
+      {
+        "name": "literacy:spellings/zombified_piglin",
+        "stream": false
+      }
+    ]
+  },
+  "word.acacia_tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/acacia_tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.allay": {
+    "sounds": [
+      {
+        "name": "literacy:words/allay",
+        "stream": false
+      }
+    ]
+  },
+  "word.amethyst": {
+    "sounds": [
+      {
+        "name": "literacy:words/amethyst",
+        "stream": false
+      }
+    ]
+  },
+  "word.anvil": {
+    "sounds": [
+      {
+        "name": "literacy:words/anvil",
+        "stream": false
+      }
+    ]
+  },
+  "word.apple": {
+    "sounds": [
+      {
+        "name": "literacy:words/apple",
+        "stream": false
+      }
+    ]
+  },
+  "word.armadillo": {
+    "sounds": [
+      {
+        "name": "literacy:words/armadillo",
+        "stream": false
+      }
+    ]
+  },
+  "word.armor": {
+    "sounds": [
+      {
+        "name": "literacy:words/armor",
+        "stream": false
+      }
+    ]
+  },
+  "word.arrow": {
+    "sounds": [
+      {
+        "name": "literacy:words/arrow",
+        "stream": false
+      }
+    ]
+  },
+  "word.axe": {
+    "sounds": [
+      {
+        "name": "literacy:words/axe",
+        "stream": false
+      }
+    ]
+  },
+  "word.axolotl": {
+    "sounds": [
+      {
+        "name": "literacy:words/axolotl",
+        "stream": false
+      }
+    ]
+  },
+  "word.bamboo": {
+    "sounds": [
+      {
+        "name": "literacy:words/bamboo",
+        "stream": false
+      }
+    ]
+  },
+  "word.banner": {
+    "sounds": [
+      {
+        "name": "literacy:words/banner",
+        "stream": false
+      }
+    ]
+  },
+  "word.barrel": {
+    "sounds": [
+      {
+        "name": "literacy:words/barrel",
+        "stream": false
+      }
+    ]
+  },
+  "word.basalt": {
+    "sounds": [
+      {
+        "name": "literacy:words/basalt",
+        "stream": false
+      }
+    ]
+  },
+  "word.bat": {
+    "sounds": [
+      {
+        "name": "literacy:words/bat",
+        "stream": false
+      }
+    ]
+  },
+  "word.bed": {
+    "sounds": [
+      {
+        "name": "literacy:words/bed",
+        "stream": false
+      }
+    ]
+  },
+  "word.bee": {
+    "sounds": [
+      {
+        "name": "literacy:words/bee",
+        "stream": false
+      }
+    ]
+  },
+  "word.bell": {
+    "sounds": [
+      {
+        "name": "literacy:words/bell",
+        "stream": false
+      }
+    ]
+  },
+  "word.birch_tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/birch_tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.black": {
+    "sounds": [
+      {
+        "name": "literacy:words/black",
+        "stream": false
+      }
+    ]
+  },
+  "word.blaze": {
+    "sounds": [
+      {
+        "name": "literacy:words/blaze",
+        "stream": false
+      }
+    ]
+  },
+  "word.blue": {
+    "sounds": [
+      {
+        "name": "literacy:words/blue",
+        "stream": false
+      }
+    ]
+  },
+  "word.boat": {
+    "sounds": [
+      {
+        "name": "literacy:words/boat",
+        "stream": false
+      }
+    ]
+  },
+  "word.bone": {
+    "sounds": [
+      {
+        "name": "literacy:words/bone",
+        "stream": false
+      }
+    ]
+  },
+  "word.bone_meal": {
+    "sounds": [
+      {
+        "name": "literacy:words/bone_meal",
+        "stream": false
+      }
+    ]
+  },
+  "word.book": {
+    "sounds": [
+      {
+        "name": "literacy:words/book",
+        "stream": false
+      }
+    ]
+  },
+  "word.bookshelf": {
+    "sounds": [
+      {
+        "name": "literacy:words/bookshelf",
+        "stream": false
+      }
+    ]
+  },
+  "word.boots": {
+    "sounds": [
+      {
+        "name": "literacy:words/boots",
+        "stream": false
+      }
+    ]
+  },
+  "word.bottle": {
+    "sounds": [
+      {
+        "name": "literacy:words/bottle",
+        "stream": false
+      }
+    ]
+  },
+  "word.bow": {
+    "sounds": [
+      {
+        "name": "literacy:words/bow",
+        "stream": false
+      }
+    ]
+  },
+  "word.bowl": {
+    "sounds": [
+      {
+        "name": "literacy:words/bowl",
+        "stream": false
+      }
+    ]
+  },
+  "word.bread": {
+    "sounds": [
+      {
+        "name": "literacy:words/bread",
+        "stream": false
+      }
+    ]
+  },
+  "word.breeze": {
+    "sounds": [
+      {
+        "name": "literacy:words/breeze",
+        "stream": false
+      }
+    ]
+  },
+  "word.brick": {
+    "sounds": [
+      {
+        "name": "literacy:words/brick",
+        "stream": false
+      }
+    ]
+  },
+  "word.brown": {
+    "sounds": [
+      {
+        "name": "literacy:words/brown",
+        "stream": false
+      }
+    ]
+  },
+  "word.brush": {
+    "sounds": [
+      {
+        "name": "literacy:words/brush",
+        "stream": false
+      }
+    ]
+  },
+  "word.bucket": {
+    "sounds": [
+      {
+        "name": "literacy:words/bucket",
+        "stream": false
+      }
+    ]
+  },
+  "word.bud": {
+    "sounds": [
+      {
+        "name": "literacy:words/bud",
+        "stream": false
+      }
+    ]
+  },
+  "word.bush": {
+    "sounds": [
+      {
+        "name": "literacy:words/bush",
+        "stream": false
+      }
+    ]
+  },
+  "word.button": {
+    "sounds": [
+      {
+        "name": "literacy:words/button",
+        "stream": false
+      }
+    ]
+  },
+  "word.cactus": {
+    "sounds": [
+      {
+        "name": "literacy:words/cactus",
+        "stream": false
+      }
+    ]
+  },
+  "word.cake": {
+    "sounds": [
+      {
+        "name": "literacy:words/cake",
+        "stream": false
+      }
+    ]
+  },
+  "word.camel": {
+    "sounds": [
+      {
+        "name": "literacy:words/camel",
+        "stream": false
+      }
+    ]
+  },
+  "word.camel_husk": {
+    "sounds": [
+      {
+        "name": "literacy:words/camel_husk",
+        "stream": false
+      }
+    ]
+  },
+  "word.campfire": {
+    "sounds": [
+      {
+        "name": "literacy:words/campfire",
+        "stream": false
+      }
+    ]
+  },
+  "word.cane": {
+    "sounds": [
+      {
+        "name": "literacy:words/cane",
+        "stream": false
+      }
+    ]
+  },
+  "word.carpet": {
+    "sounds": [
+      {
+        "name": "literacy:words/carpet",
+        "stream": false
+      }
+    ]
+  },
+  "word.carrot": {
+    "sounds": [
+      {
+        "name": "literacy:words/carrot",
+        "stream": false
+      }
+    ]
+  },
+  "word.cat": {
+    "sounds": [
+      {
+        "name": "literacy:words/cat",
+        "stream": false
+      }
+    ]
+  },
+  "word.cauldron": {
+    "sounds": [
+      {
+        "name": "literacy:words/cauldron",
+        "stream": false
+      }
+    ]
+  },
+  "word.chain": {
+    "sounds": [
+      {
+        "name": "literacy:words/chain",
+        "stream": false
+      }
+    ]
+  },
+  "word.cherry_tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/cherry_tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.chest": {
+    "sounds": [
+      {
+        "name": "literacy:words/chest",
+        "stream": false
+      }
+    ]
+  },
+  "word.chicken": {
+    "sounds": [
+      {
+        "name": "literacy:words/chicken",
+        "stream": false
+      }
+    ]
+  },
+  "word.clock": {
+    "sounds": [
+      {
+        "name": "literacy:words/clock",
+        "stream": false
+      }
+    ]
+  },
+  "word.coal": {
+    "sounds": [
+      {
+        "name": "literacy:words/coal",
+        "stream": false
+      }
+    ]
+  },
+  "word.cod": {
+    "sounds": [
+      {
+        "name": "literacy:words/cod",
+        "stream": false
+      }
+    ]
+  },
+  "word.compass": {
+    "sounds": [
+      {
+        "name": "literacy:words/compass",
+        "stream": false
+      }
+    ]
+  },
+  "word.composter": {
+    "sounds": [
+      {
+        "name": "literacy:words/composter",
+        "stream": false
+      }
+    ]
+  },
+  "word.cookie": {
+    "sounds": [
+      {
+        "name": "literacy:words/cookie",
+        "stream": false
+      }
+    ]
+  },
+  "word.copper": {
+    "sounds": [
+      {
+        "name": "literacy:words/copper",
+        "stream": false
+      }
+    ]
+  },
+  "word.copper_golem": {
+    "sounds": [
+      {
+        "name": "literacy:words/copper_golem",
+        "stream": false
+      }
+    ]
+  },
+  "word.coral": {
+    "sounds": [
+      {
+        "name": "literacy:words/coral",
+        "stream": false
+      }
+    ]
+  },
+  "word.cow": {
+    "sounds": [
+      {
+        "name": "literacy:words/cow",
+        "stream": false
+      }
+    ]
+  },
+  "word.creaking": {
+    "sounds": [
+      {
+        "name": "literacy:words/creaking",
+        "stream": false
+      }
+    ]
+  },
+  "word.creeper": {
+    "sounds": [
+      {
+        "name": "literacy:words/creeper",
+        "stream": false
+      }
+    ]
+  },
+  "word.cyan": {
+    "sounds": [
+      {
+        "name": "literacy:words/cyan",
+        "stream": false
+      }
+    ]
+  },
+  "word.diamond": {
+    "sounds": [
+      {
+        "name": "literacy:words/diamond",
+        "stream": false
+      }
+    ]
+  },
+  "word.dirt": {
+    "sounds": [
+      {
+        "name": "literacy:words/dirt",
+        "stream": false
+      }
+    ]
+  },
+  "word.dolphin": {
+    "sounds": [
+      {
+        "name": "literacy:words/dolphin",
+        "stream": false
+      }
+    ]
+  },
+  "word.donkey": {
+    "sounds": [
+      {
+        "name": "literacy:words/donkey",
+        "stream": false
+      }
+    ]
+  },
+  "word.door": {
+    "sounds": [
+      {
+        "name": "literacy:words/door",
+        "stream": false
+      }
+    ]
+  },
+  "word.dragon": {
+    "sounds": [
+      {
+        "name": "literacy:words/dragon",
+        "stream": false
+      }
+    ]
+  },
+  "word.drip": {
+    "sounds": [
+      {
+        "name": "literacy:words/drip",
+        "stream": false
+      }
+    ]
+  },
+  "word.dust": {
+    "sounds": [
+      {
+        "name": "literacy:words/dust",
+        "stream": false
+      }
+    ]
+  },
+  "word.dye": {
+    "sounds": [
+      {
+        "name": "literacy:words/dye",
+        "stream": false
+      }
+    ]
+  },
+  "word.egg": {
+    "sounds": [
+      {
+        "name": "literacy:words/egg",
+        "stream": false
+      }
+    ]
+  },
+  "word.elder_guardian": {
+    "sounds": [
+      {
+        "name": "literacy:words/elder_guardian",
+        "stream": false
+      }
+    ]
+  },
+  "word.emerald": {
+    "sounds": [
+      {
+        "name": "literacy:words/emerald",
+        "stream": false
+      }
+    ]
+  },
+  "word.ender_dragon": {
+    "sounds": [
+      {
+        "name": "literacy:words/ender_dragon",
+        "stream": false
+      }
+    ]
+  },
+  "word.enderman": {
+    "sounds": [
+      {
+        "name": "literacy:words/enderman",
+        "stream": false
+      }
+    ]
+  },
+  "word.endermite": {
+    "sounds": [
+      {
+        "name": "literacy:words/endermite",
+        "stream": false
+      }
+    ]
+  },
+  "word.evoker": {
+    "sounds": [
+      {
+        "name": "literacy:words/evoker",
+        "stream": false
+      }
+    ]
+  },
+  "word.feather": {
+    "sounds": [
+      {
+        "name": "literacy:words/feather",
+        "stream": false
+      }
+    ]
+  },
+  "word.fence": {
+    "sounds": [
+      {
+        "name": "literacy:words/fence",
+        "stream": false
+      }
+    ]
+  },
+  "word.fern": {
+    "sounds": [
+      {
+        "name": "literacy:words/fern",
+        "stream": false
+      }
+    ]
+  },
+  "word.fire": {
+    "sounds": [
+      {
+        "name": "literacy:words/fire",
+        "stream": false
+      }
+    ]
+  },
+  "word.firework": {
+    "sounds": [
+      {
+        "name": "literacy:words/firework",
+        "stream": false
+      }
+    ]
+  },
+  "word.fish": {
+    "sounds": [
+      {
+        "name": "literacy:words/fish",
+        "stream": false
+      }
+    ]
+  },
+  "word.flint": {
+    "sounds": [
+      {
+        "name": "literacy:words/flint",
+        "stream": false
+      }
+    ]
+  },
+  "word.flower": {
+    "sounds": [
+      {
+        "name": "literacy:words/flower",
+        "stream": false
+      }
+    ]
+  },
+  "word.fox": {
+    "sounds": [
+      {
+        "name": "literacy:words/fox",
+        "stream": false
+      }
+    ]
+  },
+  "word.frame": {
+    "sounds": [
+      {
+        "name": "literacy:words/frame",
+        "stream": false
+      }
+    ]
+  },
+  "word.frog": {
+    "sounds": [
+      {
+        "name": "literacy:words/frog",
+        "stream": false
+      }
+    ]
+  },
+  "word.furnace": {
+    "sounds": [
+      {
+        "name": "literacy:words/furnace",
+        "stream": false
+      }
+    ]
+  },
+  "word.gate": {
+    "sounds": [
+      {
+        "name": "literacy:words/gate",
+        "stream": false
+      }
+    ]
+  },
+  "word.ghast": {
+    "sounds": [
+      {
+        "name": "literacy:words/ghast",
+        "stream": false
+      }
+    ]
+  },
+  "word.glass": {
+    "sounds": [
+      {
+        "name": "literacy:words/glass",
+        "stream": false
+      }
+    ]
+  },
+  "word.goat": {
+    "sounds": [
+      {
+        "name": "literacy:words/goat",
+        "stream": false
+      }
+    ]
+  },
+  "word.gold": {
+    "sounds": [
+      {
+        "name": "literacy:words/gold",
+        "stream": false
+      }
+    ]
+  },
+  "word.granite": {
+    "sounds": [
+      {
+        "name": "literacy:words/granite",
+        "stream": false
+      }
+    ]
+  },
+  "word.grass": {
+    "sounds": [
+      {
+        "name": "literacy:words/grass",
+        "stream": false
+      }
+    ]
+  },
+  "word.gravel": {
+    "sounds": [
+      {
+        "name": "literacy:words/gravel",
+        "stream": false
+      }
+    ]
+  },
+  "word.gray": {
+    "sounds": [
+      {
+        "name": "literacy:words/gray",
+        "stream": false
+      }
+    ]
+  },
+  "word.green": {
+    "sounds": [
+      {
+        "name": "literacy:words/green",
+        "stream": false
+      }
+    ]
+  },
+  "word.grindstone": {
+    "sounds": [
+      {
+        "name": "literacy:words/grindstone",
+        "stream": false
+      }
+    ]
+  },
+  "word.guardian": {
+    "sounds": [
+      {
+        "name": "literacy:words/guardian",
+        "stream": false
+      }
+    ]
+  },
+  "word.happy_ghast": {
+    "sounds": [
+      {
+        "name": "literacy:words/happy_ghast",
+        "stream": false
+      }
+    ]
+  },
+  "word.hay": {
+    "sounds": [
+      {
+        "name": "literacy:words/hay",
+        "stream": false
+      }
+    ]
+  },
+  "word.heart": {
+    "sounds": [
+      {
+        "name": "literacy:words/heart",
+        "stream": false
+      }
+    ]
+  },
+  "word.helmet": {
+    "sounds": [
+      {
+        "name": "literacy:words/helmet",
+        "stream": false
+      }
+    ]
+  },
+  "word.hive": {
+    "sounds": [
+      {
+        "name": "literacy:words/hive",
+        "stream": false
+      }
+    ]
+  },
+  "word.hoe": {
+    "sounds": [
+      {
+        "name": "literacy:words/hoe",
+        "stream": false
+      }
+    ]
+  },
+  "word.hoglin": {
+    "sounds": [
+      {
+        "name": "literacy:words/hoglin",
+        "stream": false
+      }
+    ]
+  },
+  "word.honey": {
+    "sounds": [
+      {
+        "name": "literacy:words/honey",
+        "stream": false
+      }
+    ]
+  },
+  "word.horn": {
+    "sounds": [
+      {
+        "name": "literacy:words/horn",
+        "stream": false
+      }
+    ]
+  },
+  "word.horse": {
+    "sounds": [
+      {
+        "name": "literacy:words/horse",
+        "stream": false
+      }
+    ]
+  },
+  "word.ice": {
+    "sounds": [
+      {
+        "name": "literacy:words/ice",
+        "stream": false
+      }
+    ]
+  },
+  "word.ink": {
+    "sounds": [
+      {
+        "name": "literacy:words/ink",
+        "stream": false
+      }
+    ]
+  },
+  "word.iron": {
+    "sounds": [
+      {
+        "name": "literacy:words/iron",
+        "stream": false
+      }
+    ]
+  },
+  "word.iron_golem": {
+    "sounds": [
+      {
+        "name": "literacy:words/iron_golem",
+        "stream": false
+      }
+    ]
+  },
+  "word.jukebox": {
+    "sounds": [
+      {
+        "name": "literacy:words/jukebox",
+        "stream": false
+      }
+    ]
+  },
+  "word.kelp": {
+    "sounds": [
+      {
+        "name": "literacy:words/kelp",
+        "stream": false
+      }
+    ]
+  },
+  "word.ladder": {
+    "sounds": [
+      {
+        "name": "literacy:words/ladder",
+        "stream": false
+      }
+    ]
+  },
+  "word.lamp": {
+    "sounds": [
+      {
+        "name": "literacy:words/lamp",
+        "stream": false
+      }
+    ]
+  },
+  "word.lantern": {
+    "sounds": [
+      {
+        "name": "literacy:words/lantern",
+        "stream": false
+      }
+    ]
+  },
+  "word.lead": {
+    "sounds": [
+      {
+        "name": "literacy:words/lead",
+        "stream": false
+      }
+    ]
+  },
+  "word.leaf": {
+    "sounds": [
+      {
+        "name": "literacy:words/leaf",
+        "stream": false
+      }
+    ]
+  },
+  "word.leather": {
+    "sounds": [
+      {
+        "name": "literacy:words/leather",
+        "stream": false
+      }
+    ]
+  },
+  "word.leggings": {
+    "sounds": [
+      {
+        "name": "literacy:words/leggings",
+        "stream": false
+      }
+    ]
+  },
+  "word.lever": {
+    "sounds": [
+      {
+        "name": "literacy:words/lever",
+        "stream": false
+      }
+    ]
+  },
+  "word.lightning_rod": {
+    "sounds": [
+      {
+        "name": "literacy:words/lightning_rod",
+        "stream": false
+      }
+    ]
+  },
+  "word.lime": {
+    "sounds": [
+      {
+        "name": "literacy:words/lime",
+        "stream": false
+      }
+    ]
+  },
+  "word.llama": {
+    "sounds": [
+      {
+        "name": "literacy:words/llama",
+        "stream": false
+      }
+    ]
+  },
+  "word.mace": {
+    "sounds": [
+      {
+        "name": "literacy:words/mace",
+        "stream": false
+      }
+    ]
+  },
+  "word.magma": {
+    "sounds": [
+      {
+        "name": "literacy:words/magma",
+        "stream": false
+      }
+    ]
+  },
+  "word.magma_cube": {
+    "sounds": [
+      {
+        "name": "literacy:words/magma_cube",
+        "stream": false
+      }
+    ]
+  },
+  "word.mangrove_tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/mangrove_tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.map": {
+    "sounds": [
+      {
+        "name": "literacy:words/map",
+        "stream": false
+      }
+    ]
+  },
+  "word.melon": {
+    "sounds": [
+      {
+        "name": "literacy:words/melon",
+        "stream": false
+      }
+    ]
+  },
+  "word.milk": {
+    "sounds": [
+      {
+        "name": "literacy:words/milk",
+        "stream": false
+      }
+    ]
+  },
+  "word.mooshroom": {
+    "sounds": [
+      {
+        "name": "literacy:words/mooshroom",
+        "stream": false
+      }
+    ]
+  },
+  "word.moss": {
+    "sounds": [
+      {
+        "name": "literacy:words/moss",
+        "stream": false
+      }
+    ]
+  },
+  "word.mud": {
+    "sounds": [
+      {
+        "name": "literacy:words/mud",
+        "stream": false
+      }
+    ]
+  },
+  "word.mule": {
+    "sounds": [
+      {
+        "name": "literacy:words/mule",
+        "stream": false
+      }
+    ]
+  },
+  "word.mushroom": {
+    "sounds": [
+      {
+        "name": "literacy:words/mushroom",
+        "stream": false
+      }
+    ]
+  },
+  "word.nautilus": {
+    "sounds": [
+      {
+        "name": "literacy:words/nautilus",
+        "stream": false
+      }
+    ]
+  },
+  "word.nest": {
+    "sounds": [
+      {
+        "name": "literacy:words/nest",
+        "stream": false
+      }
+    ]
+  },
+  "word.note": {
+    "sounds": [
+      {
+        "name": "literacy:words/note",
+        "stream": false
+      }
+    ]
+  },
+  "word.oak_tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/oak_tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.obsidian": {
+    "sounds": [
+      {
+        "name": "literacy:words/obsidian",
+        "stream": false
+      }
+    ]
+  },
+  "word.ocelot": {
+    "sounds": [
+      {
+        "name": "literacy:words/ocelot",
+        "stream": false
+      }
+    ]
+  },
+  "word.orange": {
+    "sounds": [
+      {
+        "name": "literacy:words/orange",
+        "stream": false
+      }
+    ]
+  },
+  "word.panda": {
+    "sounds": [
+      {
+        "name": "literacy:words/panda",
+        "stream": false
+      }
+    ]
+  },
+  "word.pane": {
+    "sounds": [
+      {
+        "name": "literacy:words/pane",
+        "stream": false
+      }
+    ]
+  },
+  "word.paper": {
+    "sounds": [
+      {
+        "name": "literacy:words/paper",
+        "stream": false
+      }
+    ]
+  },
+  "word.parrot": {
+    "sounds": [
+      {
+        "name": "literacy:words/parrot",
+        "stream": false
+      }
+    ]
+  },
+  "word.path": {
+    "sounds": [
+      {
+        "name": "literacy:words/path",
+        "stream": false
+      }
+    ]
+  },
+  "word.pearl": {
+    "sounds": [
+      {
+        "name": "literacy:words/pearl",
+        "stream": false
+      }
+    ]
+  },
+  "word.phantom": {
+    "sounds": [
+      {
+        "name": "literacy:words/phantom",
+        "stream": false
+      }
+    ]
+  },
+  "word.pickaxe": {
+    "sounds": [
+      {
+        "name": "literacy:words/pickaxe",
+        "stream": false
+      }
+    ]
+  },
+  "word.pie": {
+    "sounds": [
+      {
+        "name": "literacy:words/pie",
+        "stream": false
+      }
+    ]
+  },
+  "word.pig": {
+    "sounds": [
+      {
+        "name": "literacy:words/pig",
+        "stream": false
+      }
+    ]
+  },
+  "word.piglin": {
+    "sounds": [
+      {
+        "name": "literacy:words/piglin",
+        "stream": false
+      }
+    ]
+  },
+  "word.piglin_brute": {
+    "sounds": [
+      {
+        "name": "literacy:words/piglin_brute",
+        "stream": false
+      }
+    ]
+  },
+  "word.pillager": {
+    "sounds": [
+      {
+        "name": "literacy:words/pillager",
+        "stream": false
+      }
+    ]
+  },
+  "word.pink": {
+    "sounds": [
+      {
+        "name": "literacy:words/pink",
+        "stream": false
+      }
+    ]
+  },
+  "word.planks": {
+    "sounds": [
+      {
+        "name": "literacy:words/planks",
+        "stream": false
+      }
+    ]
+  },
+  "word.plant": {
+    "sounds": [
+      {
+        "name": "literacy:words/plant",
+        "stream": false
+      }
+    ]
+  },
+  "word.pod": {
+    "sounds": [
+      {
+        "name": "literacy:words/pod",
+        "stream": false
+      }
+    ]
+  },
+  "word.polar_bear": {
+    "sounds": [
+      {
+        "name": "literacy:words/polar_bear",
+        "stream": false
+      }
+    ]
+  },
+  "word.pot": {
+    "sounds": [
+      {
+        "name": "literacy:words/pot",
+        "stream": false
+      }
+    ]
+  },
+  "word.potato": {
+    "sounds": [
+      {
+        "name": "literacy:words/potato",
+        "stream": false
+      }
+    ]
+  },
+  "word.pufferfish": {
+    "sounds": [
+      {
+        "name": "literacy:words/pufferfish",
+        "stream": false
+      }
+    ]
+  },
+  "word.pumpkin": {
+    "sounds": [
+      {
+        "name": "literacy:words/pumpkin",
+        "stream": false
+      }
+    ]
+  },
+  "word.purple": {
+    "sounds": [
+      {
+        "name": "literacy:words/purple",
+        "stream": false
+      }
+    ]
+  },
+  "word.quartz": {
+    "sounds": [
+      {
+        "name": "literacy:words/quartz",
+        "stream": false
+      }
+    ]
+  },
+  "word.rabbit": {
+    "sounds": [
+      {
+        "name": "literacy:words/rabbit",
+        "stream": false
+      }
+    ]
+  },
+  "word.rail": {
+    "sounds": [
+      {
+        "name": "literacy:words/rail",
+        "stream": false
+      }
+    ]
+  },
+  "word.ravager": {
+    "sounds": [
+      {
+        "name": "literacy:words/ravager",
+        "stream": false
+      }
+    ]
+  },
+  "word.raw": {
+    "sounds": [
+      {
+        "name": "literacy:words/raw",
+        "stream": false
+      }
+    ]
+  },
+  "word.red": {
+    "sounds": [
+      {
+        "name": "literacy:words/red",
+        "stream": false
+      }
+    ]
+  },
+  "word.resin": {
+    "sounds": [
+      {
+        "name": "literacy:words/resin",
+        "stream": false
+      }
+    ]
+  },
+  "word.rock": {
+    "sounds": [
+      {
+        "name": "literacy:words/rock",
+        "stream": false
+      }
+    ]
+  },
+  "word.rod": {
+    "sounds": [
+      {
+        "name": "literacy:words/rod",
+        "stream": false
+      }
+    ]
+  },
+  "word.root": {
+    "sounds": [
+      {
+        "name": "literacy:words/root",
+        "stream": false
+      }
+    ]
+  },
+  "word.rose": {
+    "sounds": [
+      {
+        "name": "literacy:words/rose",
+        "stream": false
+      }
+    ]
+  },
+  "word.saddle": {
+    "sounds": [
+      {
+        "name": "literacy:words/saddle",
+        "stream": false
+      }
+    ]
+  },
+  "word.sand": {
+    "sounds": [
+      {
+        "name": "literacy:words/sand",
+        "stream": false
+      }
+    ]
+  },
+  "word.sandstone": {
+    "sounds": [
+      {
+        "name": "literacy:words/sandstone",
+        "stream": false
+      }
+    ]
+  },
+  "word.scaffolding": {
+    "sounds": [
+      {
+        "name": "literacy:words/scaffolding",
+        "stream": false
+      }
+    ]
+  },
+  "word.seed": {
+    "sounds": [
+      {
+        "name": "literacy:words/seed",
+        "stream": false
+      }
+    ]
+  },
+  "word.shears": {
+    "sounds": [
+      {
+        "name": "literacy:words/shears",
+        "stream": false
+      }
+    ]
+  },
+  "word.sheep": {
+    "sounds": [
+      {
+        "name": "literacy:words/sheep",
+        "stream": false
+      }
+    ]
+  },
+  "word.shell": {
+    "sounds": [
+      {
+        "name": "literacy:words/shell",
+        "stream": false
+      }
+    ]
+  },
+  "word.shield": {
+    "sounds": [
+      {
+        "name": "literacy:words/shield",
+        "stream": false
+      }
+    ]
+  },
+  "word.shovel": {
+    "sounds": [
+      {
+        "name": "literacy:words/shovel",
+        "stream": false
+      }
+    ]
+  },
+  "word.shulker": {
+    "sounds": [
+      {
+        "name": "literacy:words/shulker",
+        "stream": false
+      }
+    ]
+  },
+  "word.sign": {
+    "sounds": [
+      {
+        "name": "literacy:words/sign",
+        "stream": false
+      }
+    ]
+  },
+  "word.silverfish": {
+    "sounds": [
+      {
+        "name": "literacy:words/silverfish",
+        "stream": false
+      }
+    ]
+  },
+  "word.skeleton": {
+    "sounds": [
+      {
+        "name": "literacy:words/skeleton",
+        "stream": false
+      }
+    ]
+  },
+  "word.slab": {
+    "sounds": [
+      {
+        "name": "literacy:words/slab",
+        "stream": false
+      }
+    ]
+  },
+  "word.slime": {
+    "sounds": [
+      {
+        "name": "literacy:words/slime",
+        "stream": false
+      }
+    ]
+  },
+  "word.smoker": {
+    "sounds": [
+      {
+        "name": "literacy:words/smoker",
+        "stream": false
+      }
+    ]
+  },
+  "word.sniffer": {
+    "sounds": [
+      {
+        "name": "literacy:words/sniffer",
+        "stream": false
+      }
+    ]
+  },
+  "word.snow": {
+    "sounds": [
+      {
+        "name": "literacy:words/snow",
+        "stream": false
+      }
+    ]
+  },
+  "word.snow_golem": {
+    "sounds": [
+      {
+        "name": "literacy:words/snow_golem",
+        "stream": false
+      }
+    ]
+  },
+  "word.snowball": {
+    "sounds": [
+      {
+        "name": "literacy:words/snowball",
+        "stream": false
+      }
+    ]
+  },
+  "word.spear": {
+    "sounds": [
+      {
+        "name": "literacy:words/spear",
+        "stream": false
+      }
+    ]
+  },
+  "word.spider": {
+    "sounds": [
+      {
+        "name": "literacy:words/spider",
+        "stream": false
+      }
+    ]
+  },
+  "word.sponge": {
+    "sounds": [
+      {
+        "name": "literacy:words/sponge",
+        "stream": false
+      }
+    ]
+  },
+  "word.spruce_tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/spruce_tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.spyglass": {
+    "sounds": [
+      {
+        "name": "literacy:words/spyglass",
+        "stream": false
+      }
+    ]
+  },
+  "word.squid": {
+    "sounds": [
+      {
+        "name": "literacy:words/squid",
+        "stream": false
+      }
+    ]
+  },
+  "word.stairs": {
+    "sounds": [
+      {
+        "name": "literacy:words/stairs",
+        "stream": false
+      }
+    ]
+  },
+  "word.stick": {
+    "sounds": [
+      {
+        "name": "literacy:words/stick",
+        "stream": false
+      }
+    ]
+  },
+  "word.strider": {
+    "sounds": [
+      {
+        "name": "literacy:words/strider",
+        "stream": false
+      }
+    ]
+  },
+  "word.string": {
+    "sounds": [
+      {
+        "name": "literacy:words/string",
+        "stream": false
+      }
+    ]
+  },
+  "word.sugar": {
+    "sounds": [
+      {
+        "name": "literacy:words/sugar",
+        "stream": false
+      }
+    ]
+  },
+  "word.sulfur": {
+    "sounds": [
+      {
+        "name": "literacy:words/sulfur",
+        "stream": false
+      }
+    ]
+  },
+  "word.sulfur_cube": {
+    "sounds": [
+      {
+        "name": "literacy:words/sulfur_cube",
+        "stream": false
+      }
+    ]
+  },
+  "word.sunflower": {
+    "sounds": [
+      {
+        "name": "literacy:words/sunflower",
+        "stream": false
+      }
+    ]
+  },
+  "word.sword": {
+    "sounds": [
+      {
+        "name": "literacy:words/sword",
+        "stream": false
+      }
+    ]
+  },
+  "word.tadpole": {
+    "sounds": [
+      {
+        "name": "literacy:words/tadpole",
+        "stream": false
+      }
+    ]
+  },
+  "word.tnt": {
+    "sounds": [
+      {
+        "name": "literacy:words/tnt",
+        "stream": false
+      }
+    ]
+  },
+  "word.torch": {
+    "sounds": [
+      {
+        "name": "literacy:words/torch",
+        "stream": false
+      }
+    ]
+  },
+  "word.trapdoor": {
+    "sounds": [
+      {
+        "name": "literacy:words/trapdoor",
+        "stream": false
+      }
+    ]
+  },
+  "word.tree": {
+    "sounds": [
+      {
+        "name": "literacy:words/tree",
+        "stream": false
+      }
+    ]
+  },
+  "word.trident": {
+    "sounds": [
+      {
+        "name": "literacy:words/trident",
+        "stream": false
+      }
+    ]
+  },
+  "word.tuff": {
+    "sounds": [
+      {
+        "name": "literacy:words/tuff",
+        "stream": false
+      }
+    ]
+  },
+  "word.tulip": {
+    "sounds": [
+      {
+        "name": "literacy:words/tulip",
+        "stream": false
+      }
+    ]
+  },
+  "word.turtle": {
+    "sounds": [
+      {
+        "name": "literacy:words/turtle",
+        "stream": false
+      }
+    ]
+  },
+  "word.vex": {
+    "sounds": [
+      {
+        "name": "literacy:words/vex",
+        "stream": false
+      }
+    ]
+  },
+  "word.villager": {
+    "sounds": [
+      {
+        "name": "literacy:words/villager",
+        "stream": false
+      }
+    ]
+  },
+  "word.vindicator": {
+    "sounds": [
+      {
+        "name": "literacy:words/vindicator",
+        "stream": false
+      }
+    ]
+  },
+  "word.vine": {
+    "sounds": [
+      {
+        "name": "literacy:words/vine",
+        "stream": false
+      }
+    ]
+  },
+  "word.wall": {
+    "sounds": [
+      {
+        "name": "literacy:words/wall",
+        "stream": false
+      }
+    ]
+  },
+  "word.warden": {
+    "sounds": [
+      {
+        "name": "literacy:words/warden",
+        "stream": false
+      }
+    ]
+  },
+  "word.web": {
+    "sounds": [
+      {
+        "name": "literacy:words/web",
+        "stream": false
+      }
+    ]
+  },
+  "word.wheat": {
+    "sounds": [
+      {
+        "name": "literacy:words/wheat",
+        "stream": false
+      }
+    ]
+  },
+  "word.white": {
+    "sounds": [
+      {
+        "name": "literacy:words/white",
+        "stream": false
+      }
+    ]
+  },
+  "word.witch": {
+    "sounds": [
+      {
+        "name": "literacy:words/witch",
+        "stream": false
+      }
+    ]
+  },
+  "word.wither": {
+    "sounds": [
+      {
+        "name": "literacy:words/wither",
+        "stream": false
+      }
+    ]
+  },
+  "word.wolf": {
+    "sounds": [
+      {
+        "name": "literacy:words/wolf",
+        "stream": false
+      }
+    ]
+  },
+  "word.wood": {
+    "sounds": [
+      {
+        "name": "literacy:words/wood",
+        "stream": false
+      }
+    ]
+  },
+  "word.wool": {
+    "sounds": [
+      {
+        "name": "literacy:words/wool",
+        "stream": false
+      }
+    ]
+  },
+  "word.yellow": {
+    "sounds": [
+      {
+        "name": "literacy:words/yellow",
+        "stream": false
+      }
+    ]
+  },
+  "word.zoglin": {
+    "sounds": [
+      {
+        "name": "literacy:words/zoglin",
+        "stream": false
+      }
+    ]
+  },
+  "word.zombie": {
+    "sounds": [
+      {
+        "name": "literacy:words/zombie",
+        "stream": false
+      }
+    ]
+  },
+  "word.zombified_piglin": {
+    "sounds": [
+      {
+        "name": "literacy:words/zombified_piglin",
+        "stream": false
+      }
+    ]
+  }
+}

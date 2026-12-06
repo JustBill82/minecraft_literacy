@@ -1,0 +1,18 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "03_common_digraphs",
+  "title": "Common Digraphs in Minecraft",
+  "stage_order": 3,
+  "didactic_focus": [
+    "sh_ch_th_ph_qu",
+    "common_digraphs",
+    "sound_to_print_links",
+    "revisit_short_vowels"
+  ],
+  "prerequisites": [
+    "01_concrete_short_words",
+    "02_short_vowels_and_contrasts"
+  ],
+  "concepts": []
+}

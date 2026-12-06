@@ -1,0 +1,17 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "07_compounds_and_multisyllables",
+  "title": "Compounds and Multisyllable Minecraft Words",
+  "stage_order": 7,
+  "didactic_focus": [
+    "compound_words",
+    "compound_phrases",
+    "multisyllable_words",
+    "pattern_review"
+  ],
+  "prerequisites": [
+    "06_complex_vowels_and_endings"
+  ],
+  "concepts": []
+}

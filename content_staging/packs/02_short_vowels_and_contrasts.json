@@ -1,0 +1,106 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "02_short_vowels_and_contrasts",
+  "title": "Short Vowels and Friendly Contrasts",
+  "stage_order": 2,
+  "didactic_focus": [
+    "short_vowel_contrasts",
+    "rhyme_families",
+    "simple_clusters",
+    "concrete_objects"
+  ],
+  "prerequisites": [
+    "01_concrete_short_words"
+  ],
+  "concepts": [
+    {
+      "id": "box",
+      "word": "BOX",
+      "spelling": [
+        "B",
+        "O",
+        "X"
+      ],
+      "focus": [
+        "short_o",
+        "cvc",
+        "concrete_container"
+      ],
+      "sound_parts": [
+        {
+          "print": "B",
+          "phoneme": "/b/",
+          "kokoro_text": "B sound",
+          "review_required": true
+        },
+        {
+          "print": "O",
+          "phoneme": "/\u014f/",
+          "kokoro_text": "short O",
+          "review_required": true
+        },
+        {
+          "print": "X",
+          "phoneme": "/ks/",
+          "kokoro_text": "X says K-S",
+          "review_required": true
+        }
+      ],
+      "rhyme_family": "ox",
+      "contrast_words": [
+        "FOX",
+        "COD"
+      ],
+      "review_links": [
+        "pot",
+        "pod"
+      ],
+      "triggers": [
+        {
+          "type": "use_block",
+          "registry_ids": [
+            "minecraft:shulker_box",
+            "minecraft:white_shulker_box",
+            "minecraft:orange_shulker_box",
+            "minecraft:magenta_shulker_box",
+            "minecraft:light_blue_shulker_box",
+            "minecraft:yellow_shulker_box",
+            "minecraft:lime_shulker_box",
+            "minecraft:pink_shulker_box",
+            "minecraft:gray_shulker_box",
+            "minecraft:light_gray_shulker_box",
+            "minecraft:cyan_shulker_box",
+            "minecraft:purple_shulker_box",
+            "minecraft:blue_shulker_box",
+            "minecraft:brown_shulker_box",
+            "minecraft:green_shulker_box",
+            "minecraft:red_shulker_box",
+            "minecraft:black_shulker_box"
+          ],
+          "adapter_status": "future"
+        }
+      ],
+      "audio": {
+        "word": {
+          "text": "Box.",
+          "event": "literacy:word.box"
+        },
+        "spelling": {
+          "text": "B, O, X.",
+          "event": "literacy:spelling.box"
+        },
+        "combined": {
+          "text": "Box. B, O, X.",
+          "event": "literacy:combined.box"
+        },
+        "phonics": {
+          "text": "Listen and blend the sounds in BOX.",
+          "event": "literacy:phonics.box",
+          "review_required": true
+        }
+      },
+      "notes": "The label names the shared box shape of all colored shulker boxes."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "model": "hexgrad/Kokoro-82M",
+  "kokoro_version": "0.9.4",
+  "language_code": "a",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "device": "cpu",
+  "sample_rate_hz": 24000,
+  "letter_gap_seconds": 0.25,
+  "word_to_spelling_gap_seconds": 0.5,
+  "selected_review_file": "build/voice-review/01-heart-speed-0.9.wav",
+  "word_engine": {
+    "provider": "deepinfra",
+    "model": "inworld-ai/realtime-tts-1.5-max",
+    "voice_id": "y8ty8dnryhxh1who09t9",
+    "reference": "tools/voice_reference/af_heart_reference.flac",
+    "note": "Parent-selected 2026-10-10 by ear over Kokoro, Qwen3-TTS, Chatterbox, Audio8. Voice cloned from a Kokoro af_heart 0.9 sentence so words match the approved A-Z letter bank. Kokoro settings above remain the letter-bank voice and the offline fallback (remove word_engine)."
+  }
+}

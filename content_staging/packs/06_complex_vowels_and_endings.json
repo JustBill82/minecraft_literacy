@@ -1,0 +1,233 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "06_complex_vowels_and_endings",
+  "title": "Complex Vowels and Word Endings",
+  "stage_order": 6,
+  "didactic_focus": [
+    "r_controlled_vowels",
+    "complex_vowels",
+    "inflectional_endings",
+    "multisyllable_words"
+  ],
+  "prerequisites": [
+    "05_long_vowels_and_vowel_teams"
+  ],
+  "concepts": [
+    {
+      "id": "ore",
+      "word": "ORE",
+      "spelling": [
+        "O",
+        "R",
+        "E"
+      ],
+      "focus": [
+        "r_controlled_or"
+      ],
+      "sound_parts": [
+        {
+          "print": "ORE",
+          "phoneme": "/\u00f4r/",
+          "kokoro_text": "ORE r-controlled vowel",
+          "review_required": true
+        }
+      ],
+      "rhyme_family": "ore",
+      "contrast_words": [
+        "IRON",
+        "COAL"
+      ],
+      "review_links": [
+        "coal"
+      ],
+      "triggers": [
+        {
+          "type": "attack_block",
+          "registry_ids": [
+            "minecraft:deepslate_lapis_ore",
+            "minecraft:deepslate_redstone_ore",
+            "minecraft:lapis_ore",
+            "minecraft:nether_quartz_ore",
+            "minecraft:redstone_ore"
+          ],
+          "adapter_status": "available"
+        }
+      ],
+      "audio": {
+        "word": {
+          "text": "Ore.",
+          "event": "literacy:word.ore"
+        },
+        "spelling": {
+          "text": "O, R, E.",
+          "event": "literacy:spelling.ore"
+        },
+        "combined": {
+          "text": "Ore. O, R, E.",
+          "event": "literacy:combined.ore"
+        },
+        "phonics": {
+          "text": "Listen and blend the sounds in ORE.",
+          "event": "literacy:phonics.ore",
+          "review_required": true
+        }
+      }
+    },
+    {
+      "id": "lava",
+      "word": "LAVA",
+      "spelling": [
+        "L",
+        "A",
+        "V",
+        "A"
+      ],
+      "focus": [
+        "broad_a",
+        "unstressed_vowel",
+        "multisyllable"
+      ],
+      "sound_parts": [
+        {
+          "print": "L",
+          "phoneme": "/l/",
+          "kokoro_text": "L sound",
+          "review_required": true
+        },
+        {
+          "print": "A",
+          "phoneme": "/\u00e4/",
+          "kokoro_text": "broad A",
+          "review_required": true
+        },
+        {
+          "print": "V",
+          "phoneme": "/v/",
+          "kokoro_text": "V sound",
+          "review_required": true
+        },
+        {
+          "print": "A",
+          "phoneme": "/\u0259/",
+          "kokoro_text": "unstressed A",
+          "review_required": true
+        }
+      ],
+      "rhyme_family": null,
+      "contrast_words": [
+        "WATER",
+        "FIRE"
+      ],
+      "review_links": [
+        "fire"
+      ],
+      "triggers": [
+        {
+          "type": "attack_block",
+          "registry_ids": [
+            "minecraft:lava"
+          ],
+          "adapter_status": "available"
+        }
+      ],
+      "audio": {
+        "word": {
+          "text": "Lava.",
+          "event": "literacy:word.lava"
+        },
+        "spelling": {
+          "text": "L, A, V, A.",
+          "event": "literacy:spelling.lava"
+        },
+        "combined": {
+          "text": "Lava. L, A, V, A.",
+          "event": "literacy:combined.lava"
+        },
+        "phonics": {
+          "text": "Listen and blend the sounds in LAVA.",
+          "event": "literacy:phonics.lava",
+          "review_required": true
+        }
+      }
+    },
+    {
+      "id": "water",
+      "word": "WATER",
+      "spelling": [
+        "W",
+        "A",
+        "T",
+        "E",
+        "R"
+      ],
+      "focus": [
+        "broad_a",
+        "r_controlled_er",
+        "multisyllable"
+      ],
+      "sound_parts": [
+        {
+          "print": "W",
+          "phoneme": "/w/",
+          "kokoro_text": "W sound",
+          "review_required": true
+        },
+        {
+          "print": "A",
+          "phoneme": "/\u00f4/",
+          "kokoro_text": "broad A",
+          "review_required": true
+        },
+        {
+          "print": "T",
+          "phoneme": "/t/",
+          "kokoro_text": "T sound",
+          "review_required": true
+        },
+        {
+          "print": "ER",
+          "phoneme": "/\u0259r/",
+          "kokoro_text": "ER ending",
+          "review_required": true
+        }
+      ],
+      "rhyme_family": null,
+      "contrast_words": [
+        "LAVA",
+        "ICE"
+      ],
+      "review_links": [
+        "lava"
+      ],
+      "triggers": [
+        {
+          "type": "attack_block",
+          "registry_ids": [
+            "minecraft:water"
+          ],
+          "adapter_status": "available"
+        }
+      ],
+      "audio": {
+        "word": {
+          "text": "Water.",
+          "event": "literacy:word.water"
+        },
+        "spelling": {
+          "text": "W, A, T, E, R.",
+          "event": "literacy:spelling.water"
+        },
+        "combined": {
+          "text": "Water. W, A, T, E, R.",
+          "event": "literacy:combined.water"
+        },
+        "phonics": {
+          "text": "Listen and blend the sounds in WATER.",
+          "event": "literacy:phonics.water",
+          "review_required": true
+        }
+      }
+    }
+  ]
+}

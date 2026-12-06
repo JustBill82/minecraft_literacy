@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "source_design": "../../Wills_Adventure/docs/literacy_design.md",
+  "voice_profile": "../tools/voice_profile.json",
+  "principles": [
+    "Couple visible print with immediate speech.",
+    "Begin with concrete, recognizable Minecraft referents and progress by decoding complexity.",
+    "Revisit earlier sound and spelling patterns across later packs.",
+    "Use rhyme and contrast as metadata for future presentation, never as punishment or assessment.",
+    "Keep all phonics synthesis drafts subject to adult listening review."
+  ],
+  "stages": [
+    {
+      "pack_id": "01_concrete_short_words",
+      "purpose": "Establish short, concrete, high-frequency object labels."
+    },
+    {
+      "pack_id": "02_short_vowels_and_contrasts",
+      "purpose": "Strengthen short-vowel patterns and useful word contrasts."
+    },
+    {
+      "pack_id": "03_common_digraphs",
+      "purpose": "Introduce common consonant digraphs in familiar Minecraft words."
+    },
+    {
+      "pack_id": "04_initial_and_final_blends",
+      "purpose": "Move into consonant blends while retaining visible sound parts."
+    },
+    {
+      "pack_id": "05_long_vowels_and_vowel_teams",
+      "purpose": "Add long vowels, silent-e patterns, and common vowel teams."
+    },
+    {
+      "pack_id": "06_complex_vowels_and_endings",
+      "purpose": "Practice r-controlled vowels, complex vowels, and inflectional endings."
+    },
+    {
+      "pack_id": "07_compounds_and_multisyllables",
+      "purpose": "Build recognizable compound and multisyllable Minecraft vocabulary."
+    },
+    {
+      "pack_id": "08_mixed_minecraft_review",
+      "purpose": "Interleave prior patterns through additional high-interest Minecraft objects."
+    }
+  ],
+  "promotion_policy": {
+    "automatic_runtime_changes": false,
+    "requirements": [
+      "The relevant Fabric trigger adapter is implemented and tested.",
+      "The parent approves the selected concepts and their visible labels.",
+      "Word, spelling, and combined Kokoro clips pass listening review.",
+      "Phonics clips receive separate listening review and are never assumed correct from text alone.",
+      "The composed vocabulary passes the current runtime schema and full Gradle build."
+    ]
+  }
+}

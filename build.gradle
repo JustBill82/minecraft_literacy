@@ -1,0 +1,101 @@
+plugins {
+    id "net.fabricmc.fabric-loom" version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+loom {
+    splitEnvironmentSourceSets()
+
+    mods {
+        literacy {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+    testImplementation "org.junit.jupiter:junit-jupiter:5.13.4"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.13.4"
+}
+
+def generatedContentResources = layout.buildDirectory.dir("generated/contentResources")
+
+tasks.register("validateVocabulary", Exec) {
+    inputs.files("content/vocabulary.json", "content/vocabulary.schema.json", "tools/literacy_content.py")
+    commandLine "uv", "run", "python", "tools/literacy_content.py", "validate"
+}
+
+tasks.register("validateAudio", Exec) {
+    inputs.files("content/vocabulary.json", "content/vocabulary.schema.json", "src/main/resources/assets/literacy/sounds.json", "tools/literacy_content.py")
+    inputs.dir("src/main/resources/assets/literacy/sounds")
+    commandLine "uv", "run", "python", "tools/literacy_content.py", "validate-audio"
+}
+
+tasks.register("validateStagedContent", Exec) {
+    inputs.dir("content_staging")
+    commandLine "uv", "run", "python", "content_staging/staging_content.py", "validate"
+}
+
+tasks.register("testContentTools", Exec) {
+    inputs.dir("content_staging")
+    inputs.dir("tests")
+    commandLine "uv", "run", "python", "-m", "unittest", "discover", "-s", "tests", "-p", "test*.py"
+}
+
+tasks.register("stageVocabulary", Copy) {
+    dependsOn(tasks.named("validateVocabulary"))
+    from("content/vocabulary.json")
+    into(generatedContentResources.map { it.dir("assets/literacy") })
+}
+
+sourceSets.main.resources.srcDir(generatedContentResources)
+processResources.dependsOn(tasks.named("stageVocabulary"))
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+}
+
+tasks.withType(Test).configureEach {
+    useJUnitPlatform()
+}
+
+tasks.named("test").configure {
+    inputs.dir("content_staging")
+}
+
+tasks.named("check").configure {
+    dependsOn(
+            tasks.named("testContentTools"),
+            tasks.named("validateStagedContent"),
+            tasks.named("validateAudio")
+    )
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+tasks.named("sourcesJar").configure {
+    dependsOn(tasks.named("stageVocabulary"))
+}

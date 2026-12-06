@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "literacy",
+  "version": "${version}",
+  "name": "Minecraft Literacy Overlay",
+  "description": "A quiet, client-only early-literacy print and speech overlay for ordinary Minecraft creative play.",
+  "authors": [
+    "JustBill82"
+  ],
+  "contact": {
+    "homepage": "https://github.com/JustBill82/minecraft_literacy",
+    "sources": "https://github.com/JustBill82/minecraft_literacy"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bill.minecraftliteracy.client.MinecraftLiteracyClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": ">=0.158.0"
+  }
+}

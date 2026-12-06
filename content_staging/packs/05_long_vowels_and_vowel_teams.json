@@ -1,0 +1,89 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "05_long_vowels_and_vowel_teams",
+  "title": "Long Vowels and Vowel Teams",
+  "stage_order": 5,
+  "didactic_focus": [
+    "long_vowels",
+    "silent_e",
+    "vowel_teams",
+    "recognizable_objects"
+  ],
+  "prerequisites": [
+    "04_initial_and_final_blends"
+  ],
+  "concepts": [
+    {
+      "id": "light",
+      "word": "LIGHT",
+      "spelling": [
+        "L",
+        "I",
+        "G",
+        "H",
+        "T"
+      ],
+      "focus": [
+        "vowel_pattern_igh",
+        "long_i"
+      ],
+      "sound_parts": [
+        {
+          "print": "L",
+          "phoneme": "/l/",
+          "kokoro_text": "L sound",
+          "review_required": true
+        },
+        {
+          "print": "IGH",
+          "phoneme": "/\u012b/",
+          "kokoro_text": "IGH vowel",
+          "review_required": true
+        },
+        {
+          "print": "T",
+          "phoneme": "/t/",
+          "kokoro_text": "T sound",
+          "review_required": true
+        }
+      ],
+      "rhyme_family": "ight",
+      "contrast_words": [
+        "LAMP",
+        "FIRE"
+      ],
+      "review_links": [
+        "lamp"
+      ],
+      "triggers": [
+        {
+          "type": "attack_block",
+          "registry_ids": [
+            "minecraft:light"
+          ],
+          "adapter_status": "available"
+        }
+      ],
+      "audio": {
+        "word": {
+          "text": "Light.",
+          "event": "literacy:word.light"
+        },
+        "spelling": {
+          "text": "L, I, G, H, T.",
+          "event": "literacy:spelling.light"
+        },
+        "combined": {
+          "text": "Light. L, I, G, H, T.",
+          "event": "literacy:combined.light"
+        },
+        "phonics": {
+          "text": "Listen and blend the sounds in LIGHT.",
+          "event": "literacy:phonics.light",
+          "review_required": true
+        }
+      }
+    }
+  ]
+}

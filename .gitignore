@@ -1,0 +1,21 @@
+.gradle/
+.idea/
+.vscode/
+.venv/
+build/
+run/
+out/
+*.iml
+
+# Local Python/model caches and generated review audio
+__pycache__/
+*.py[cod]
+.cache/
+tools/audio_source/
+
+# Local Prism/Minecraft runtime files
+instances/
+logs/
+crash-reports/
+
+playdata/

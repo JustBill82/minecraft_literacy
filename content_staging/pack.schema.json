@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minecraft-literacy.local/staged-pack.schema.json",
+  "title": "Minecraft Literacy Staged Content Pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "pack_id",
+    "title",
+    "stage_order",
+    "didactic_focus",
+    "prerequisites",
+    "concepts"
+  ],
+  "properties": {
+    "$schema": {"type": "string"},
+    "schema_version": {"const": 1},
+    "pack_id": {"type": "string", "pattern": "^[0-9]{2}_[a-z0-9_]+$"},
+    "title": {"type": "string", "minLength": 1},
+    "stage_order": {"type": "integer", "minimum": 1},
+    "didactic_focus": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z0-9_]+$"}
+    },
+    "prerequisites": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[0-9]{2}_[a-z0-9_]+$"}
+    },
+    "concepts": {
+      "type": "array",
+      "minItems": 0,
+      "items": {"$ref": "#/$defs/concept"}
+    }
+  },
+  "$defs": {
+    "concept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "word",
+        "spelling",
+        "focus",
+        "sound_parts",
+        "rhyme_family",
+        "contrast_words",
+        "review_links",
+        "triggers",
+        "audio"
+      ],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "word": {"type": "string", "pattern": "^[A-Z][A-Z ]*$"},
+        "spelling": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "pattern": "^[A-Z]$"}
+        },
+        "focus": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^[a-z0-9_]+$"}
+        },
+        "sound_parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sound_part"}
+        },
+        "rhyme_family": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "contrast_words": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^[A-Z][A-Z ]*$"}
+        },
+        "review_links": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^[a-z0-9_]+$"}
+        },
+        "triggers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/trigger"}
+        },
+        "audio": {"$ref": "#/$defs/audio"},
+        "notes": {"type": "string", "minLength": 1}
+      }
+    },
+    "sound_part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["print", "phoneme", "kokoro_text", "review_required"],
+      "properties": {
+        "print": {"type": "string", "pattern": "^[A-Z]+$"},
+        "phoneme": {"type": "string", "minLength": 1},
+        "kokoro_text": {"type": "string", "minLength": 1},
+        "review_required": {"const": true}
+      }
+    },
+    "trigger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "registry_ids", "adapter_status"],
+      "properties": {
+        "type": {
+          "enum": [
+            "attack_block",
+            "place_block",
+            "use_block",
+            "attack_entity",
+            "spawn_entity",
+            "use_entity",
+            "held_item",
+            "pickup_item"
+          ]
+        },
+        "registry_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$"
+          }
+        },
+        "adapter_status": {"enum": ["available", "future"]}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {"enum": ["attack_block", "place_block", "attack_entity", "spawn_entity", "use_entity", "held_item"]}
+            }
+          },
+          "then": {"properties": {"adapter_status": {"const": "available"}}},
+          "else": {"properties": {"adapter_status": {"const": "future"}}}
+        }
+      ]
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "spelling", "combined", "phonics"],
+      "properties": {
+        "word": {"$ref": "#/$defs/clip"},
+        "spelling": {"$ref": "#/$defs/clip"},
+        "combined": {"$ref": "#/$defs/clip"},
+        "phonics": {"$ref": "#/$defs/phonics_clip"}
+      }
+    },
+    "clip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "event"],
+      "properties": {
+        "text": {"type": "string", "minLength": 1},
+        "event": {
+          "type": "string",
+          "pattern": "^literacy:(word|spelling|combined)\\.[a-z0-9_]+$"
+        }
+      }
+    },
+    "phonics_clip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "event", "review_required"],
+      "properties": {
+        "text": {"type": "string", "minLength": 1},
+        "event": {
+          "type": "string",
+          "pattern": "^literacy:phonics\\.[a-z0-9_]+$"
+        },
+        "review_required": {"const": true}
+      }
+    }
+  }
+}

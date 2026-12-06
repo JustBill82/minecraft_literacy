@@ -1,0 +1,15 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "01_concrete_short_words",
+  "title": "Concrete Short Minecraft Words",
+  "stage_order": 1,
+  "didactic_focus": [
+    "toy_first_exposure",
+    "short_vowels",
+    "cvc_words",
+    "concrete_nouns"
+  ],
+  "prerequisites": [],
+  "concepts": []
+}

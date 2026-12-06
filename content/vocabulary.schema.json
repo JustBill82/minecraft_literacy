@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://minecraft-literacy.local/vocabulary.schema.json",
+  "title": "Minecraft Literacy Vocabulary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "concepts"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "schema_version": {"const": 1},
+    "concepts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/concept"}
+    }
+  },
+  "$defs": {
+    "concept": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "word", "spelling", "triggers", "audio"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+        "word": {"type": "string", "minLength": 1},
+        "spelling": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "cooldown_seconds": {
+          "type": ["number", "null"],
+          "minimum": 0
+        },
+        "display_seconds": {
+          "description": "Card time for clips longer than the configured display; set by generate-audio.",
+          "type": "number",
+          "minimum": 8,
+          "maximum": 30
+        },
+        "triggers": {
+          "description": "Empty only for words the mod shows on its own, such as the name card.",
+          "type": "array",
+          "minItems": 0,
+          "items": {"$ref": "#/$defs/trigger"}
+        },
+        "audio": {"$ref": "#/$defs/audio"}
+      }
+    },
+    "trigger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "registry_ids"],
+      "properties": {
+        "type": {"enum": ["attack_block", "place_block", "attack_entity", "spawn_entity", "use_entity", "held_item"]},
+        "registry_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$"
+          }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "spelling", "combined"],
+      "properties": {
+        "word": {"$ref": "#/$defs/clip"},
+        "spelling": {"$ref": "#/$defs/clip"},
+        "combined": {"$ref": "#/$defs/clip"},
+        "phonics": {"$ref": "#/$defs/clip"}
+      }
+    },
+    "clip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "event"],
+      "properties": {
+        "text": {"type": "string", "minLength": 1},
+        "event": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$"
+        }
+      }
+    }
+  }
+}

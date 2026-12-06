@@ -1,0 +1,18 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "04_initial_and_final_blends",
+  "title": "Initial and Final Blends",
+  "stage_order": 4,
+  "didactic_focus": [
+    "initial_blends",
+    "final_blends",
+    "word_building",
+    "revisit_digraphs"
+  ],
+  "prerequisites": [
+    "02_short_vowels_and_contrasts",
+    "03_common_digraphs"
+  ],
+  "concepts": []
+}

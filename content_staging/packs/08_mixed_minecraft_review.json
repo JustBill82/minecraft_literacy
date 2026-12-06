@@ -1,0 +1,17 @@
+{
+  "$schema": "../pack.schema.json",
+  "schema_version": 1,
+  "pack_id": "08_mixed_minecraft_review",
+  "title": "Mixed Minecraft Pattern Review",
+  "stage_order": 8,
+  "didactic_focus": [
+    "mixed_pattern_review",
+    "multisyllable_words",
+    "compound_words",
+    "high_interest_mobs_and_materials"
+  ],
+  "prerequisites": [
+    "07_compounds_and_multisyllables"
+  ],
+  "concepts": []
+}
