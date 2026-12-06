@@ -15,7 +15,7 @@ No lessons, quizzes, scores, timers, or learner profiles. Zero Mixins—every Fa
 
 ## Build & Verify
 
-Requirements: **Java 25** and **[uv](https://docs.astral.sh/uv/)** (Python 3.12 tooling). Everything below runs offline with zero external API keys:
+Requirements: **Java 25**, **[uv](https://docs.astral.sh/uv/)** (Python 3.12 tooling), and **`ffmpeg`** (`ffprobe` for audio validation). Everything below runs offline with zero external API keys:
 
 ```bash
 uv sync
